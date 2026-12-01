@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Regression gate for catastrophic CIDR shrinkage.
+"""Regression gate for catastrophic CIDR coverage shrinkage.
 
-Compares provider files and published presets by both prefix count and
-actual address-space coverage. Coverage is calculated from the union of
-the prefixes, so overlapping CIDRs cannot inflate the metric.
+Prefix counts are informational only: a smaller, aggregated CIDR set can
+represent exactly the same address space. The gate therefore compares the
+union of addresses covered by each dataset.
 """
 import argparse
 import ipaddress
@@ -19,29 +19,35 @@ EXCLUDED = {"all-cloud-v4.txt", "all-cloud-v6.txt", "asn-all-v4.txt",
 # source-backed profile against historical, unsupported address space.
 STALE_BASELINE_MIN_OVERLAP = 0.80
 
+
 def load(path):
     if not path.exists():
         return []
     out = []
-    for s in path.read_text(encoding="utf-8").splitlines():
-        s = s.strip()
-        if s and not s.startswith("#"):
+    for value in path.read_text(encoding="utf-8").splitlines():
+        value = value.strip()
+        if value and not value.startswith("#"):
             try:
-                out.append(ipaddress.ip_network(s, strict=False))
+                out.append(ipaddress.ip_network(value, strict=False))
             except ValueError:
                 pass
     return out
 
+
 def coverage(nets, version):
-    family = sorted({n for n in nets if n.version == version},
-                    key=lambda n: (int(n.network_address), n.prefixlen))
-    return sum(n.num_addresses for n in ipaddress.collapse_addresses(family))
+    family = sorted(
+        {network for network in nets if network.version == version},
+        key=lambda network: (int(network.network_address), network.prefixlen),
+    )
+    return sum(network.num_addresses for network in ipaddress.collapse_addresses(family))
+
 
 def iter_datasets(root):
     yield from sorted(root.glob("*-v4.txt"))
     yield from sorted(root.glob("*-v6.txt"))
     yield from sorted((root / "presets").glob("*-v4.txt"))
     yield from sorted((root / "presets").glob("*-v6.txt"))
+
 
 def iter_provider_datasets(root, version):
     """Yield source-provider datasets, excluding aggregate/ASN outputs."""
@@ -54,12 +60,12 @@ def iter_provider_datasets(root, version):
 def overlap_coverage(left, right, version):
     """Return exact address-space overlap between two prefix sets."""
     a = sorted(
-        (n for n in left if n.version == version),
-        key=lambda n: (int(n.network_address), n.prefixlen),
+        (network for network in left if network.version == version),
+        key=lambda network: (int(network.network_address), network.prefixlen),
     )
     b = sorted(
-        (n for n in right if n.version == version),
-        key=lambda n: (int(n.network_address), n.prefixlen),
+        (network for network in right if network.version == version),
+        key=lambda network: (int(network.network_address), network.prefixlen),
     )
     i = j = total = 0
     while i < len(a) and j < len(b):
@@ -73,13 +79,15 @@ def overlap_coverage(left, right, version):
             j += 1
     return total
 
+
 def main():
-    ap = argparse.ArgumentParser()
-    ap.add_argument("old")
-    ap.add_argument("new")
-    ap.add_argument("--min-previous", type=int, default=20)
-    ap.add_argument("--max-drop", type=float, default=0.80)
-    args = ap.parse_args()
+    parser = argparse.ArgumentParser()
+    parser.add_argument("old")
+    parser.add_argument("new")
+    parser.add_argument("--min-previous", type=int, default=20,
+                        help="legacy compatibility option; prefix counts are not a failure criterion")
+    parser.add_argument("--max-drop", type=float, default=0.80)
+    args = parser.parse_args()
 
     old_root = pathlib.Path(args.old)
     new_root = pathlib.Path(args.new)
@@ -94,9 +102,6 @@ def main():
 
         old_nets = load(old_path)
         new_nets = load(new_path)
-        old_count = len(old_nets)
-        new_count = len(new_nets)
-
         version = 6 if new_path.name.endswith("-v6.txt") else 4
         old_cov = coverage(old_nets, version)
         new_cov = coverage(new_nets, version)
@@ -125,9 +130,9 @@ def main():
                 )
                 continue
 
-        if old_count >= args.min_previous and new_count / old_count < (1 - args.max_drop):
-            bad.append(f"{new_path}: prefix count {old_count} -> {new_count}")
-
+        # Prefix count is deliberately not used as a gate: CIDR aggregation
+        # can reduce thousands of lines to a few prefixes without losing any
+        # address space. Exact union coverage below catches real shrinkage.
         if old_cov and new_cov / old_cov < (1 - args.max_drop):
             bad.append(f"{new_path}: coverage {old_cov} -> {new_cov}")
 
@@ -135,6 +140,7 @@ def main():
         print("\n".join(bad))
         sys.exit(1)
     print("Regression gate: OK")
+
 
 if __name__ == "__main__":
     main()
