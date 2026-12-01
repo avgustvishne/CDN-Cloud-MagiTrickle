@@ -66,9 +66,9 @@ class RegressionGateTests(unittest.TestCase):
             new = root / "new"
 
             # 256 adjacent /24s and one /16 cover exactly the same addresses.
-            old_ranges = "".join(f"10.0.{index}.0/24\\n" for index in range(256))
+            old_ranges = "".join(f"10.0.{index}.0/24\n" for index in range(256))
             self.write(old, "vultr-v4.txt", old_ranges)
-            self.write(new, "vultr-v4.txt", "10.0.0.0/16\\n")
+            self.write(new, "vultr-v4.txt", "10.0.0.0/16\n")
 
             result = self.run_gate(old, new)
 
