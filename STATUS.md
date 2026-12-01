@@ -30,8 +30,8 @@ gcore,512,212,official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE
 backblaze,6,1,static+cloud-ip-ranges,OK,0,0,0
 telegram,8,4,official+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status,OK,0,0,0
 twitter,10,4,RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status,OK,0,0,0`  
-**Отчёт сформирован:** `2026-11-30T09:03:07Z`  
-**Исходный commit:** `e013f9e9fc731a71bb15bad80baaafc35555232e`  
+**Отчёт сформирован:** `2026-12-01T02:51:24Z`  
+**Исходный commit:** `409803a437a95896d462e5c22c79d83db15775bf`  
 **Последний известный рабочий commit:** `e6b18a160c417f1a55b9da7ea4dd5af2a3794ac3`
 
 ## Данные
@@ -51,6 +51,6 @@ twitter,10,4,RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status,OK,0,0,0`
 
 ## Последний сбой
 
-`https://github.com/avgustvishne/CDN-Cloud-MagiTrickle/actions/runs/46382014697 (conclusion: failure, run: 46382014697)`
+`https://github.com/avgustvishne/CDN-Cloud-MagiTrickle/actions/runs/46559361842 (conclusion: failure, run: 46559361842)`
 
 Машиночитаемый статус: [`data/status.json`](data/status.json)
