@@ -43,7 +43,7 @@ class RegressionGateTests(unittest.TestCase):
             self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
             self.assertIn("stale published baseline detected", result.stdout)
 
-    def test_source_backed_regression_still_fails(self):
+    def test_source_backed_coverage_regression_still_fails(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
             old = root / "old"
@@ -58,6 +58,22 @@ class RegressionGateTests(unittest.TestCase):
 
             self.assertNotEqual(result.returncode, 0)
             self.assertIn("coverage 16777216 -> 256", result.stdout)
+
+    def test_cidr_aggregation_does_not_trigger_false_regression(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            old = root / "old"
+            new = root / "new"
+
+            # 256 adjacent /24s and one /16 cover exactly the same addresses.
+            old_ranges = "".join(f"10.0.{index}.0/24\n" for index in range(256))
+            self.write(old, "vultr-v4.txt", old_ranges)
+            self.write(new, "vultr-v4.txt", "10.0.0.0/16\n")
+
+            result = self.run_gate(old, new)
+
+            self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+            self.assertIn("Regression gate: OK", result.stdout)
 
 
 if __name__ == "__main__":
