@@ -187,6 +187,9 @@ jobs:
   publish:
     if: ${{ github.ref == 'refs/heads/main' && (github.event_name != 'workflow_dispatch' || inputs.dry_run == false) }}
     needs: update
+    concurrency:
+      group: magitrickle-data-publish
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
@@ -221,14 +224,16 @@ jobs:
               ':(exclude)data/status.json' \
               ':(exclude)data/bgpstream-health.json' \
               ':(exclude)data/external-source-intelligence.json' \
-              ':(exclude)data/service-intelligence.json'; then
+              ':(exclude)data/service-intelligence.json' \
+              ':(exclude)data/domains/external-consensus.txt'; then
               echo "::error::main advanced with non-status changes after validation; refusing to publish a stale artifact."
               git diff --name-only "$GITHUB_SHA" "$latest_main" -- . \
               ':(exclude)STATUS.md' \
               ':(exclude)data/status.json' \
               ':(exclude)data/bgpstream-health.json' \
               ':(exclude)data/external-source-intelligence.json' \
-              ':(exclude)data/service-intelligence.json'
+              ':(exclude)data/service-intelligence.json' \
+              ':(exclude)data/domains/external-consensus.txt'
               exit 1
             fi
             echo "main advanced only in autonomous status files; preserving those newer files and applying the validated bundle."
@@ -253,6 +258,7 @@ jobs:
             --exclude='bgpstream-health.json' \
             --exclude='external-source-intelligence.json' \
             --exclude='service-intelligence.json' \
+            --exclude='domains/external-consensus.txt' \
             publication/data/ data/
           cp publication/README.md README.md
           cp publication/UPDATE_REPORT.md UPDATE_REPORT.md
