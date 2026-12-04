@@ -1,27 +1,27 @@
-## Subscription update — v44 · 2026-12-02 07:39:32 UTC
+## Subscription update — v44 · 2026-12-04 07:40:46 UTC
 
-Generated: 2026-12-02 07:39:32 UTC
+Generated: 2026-12-04 07:40:46 UTC
 
-- Aggregate IPv4: **17,986**
-- Aggregate IPv6: **4,000**
+- Aggregate IPv4: **18,034**
+- Aggregate IPv6: **4,007**
 
 ### Changes
 
 | Provider | IPv4 (+ / -) | IPv6 (+ / -) |
 |---|---:|---:|
-| alibaba | +0 / -2 | +0 / -0 |
-| aws | +24 / -25 | +3 / -0 |
-| cdn77 | +1 / -0 | +1 / -0 |
-| cloudflare | +2 / -0 | +1 / -0 |
-| digitalocean | +3 / -0 | +0 / -0 |
-| fastly | +1 / -2 | +0 / -0 |
-| gcore | +0 / -3 | +0 / -1 |
-| hetzner | +18 / -2 | +0 / -1 |
-| melbicom | +1 / -2 | +0 / -0 |
-| microsoft | +3 / -1 | +0 / -0 |
-| oracle | +60 / -30 | +0 / -0 |
-| ovh | +44 / -11 | +32 / -0 |
-| vultr | +14 / -2 | +32 / -1555 |
+| alibaba | +2 / -6 | +0 / -0 |
+| aws | +20 / -6 | +7 / -14 |
+| cdn77 | +1 / -0 | +0 / -0 |
+| cloudflare | +3 / -0 | +0 / -0 |
+| contabo | +1 / -0 | +0 / -0 |
+| digitalocean | +0 / -1 | +0 / -0 |
+| gcore | +1 / -0 | +0 / -0 |
+| hetzner | +40 / -14 | +0 / -1 |
+| melbicom | +1 / -0 | +0 / -0 |
+| microsoft | +1 / -0 | +0 / -0 |
+| oracle | +61 / -33 | +0 / -0 |
+| ovh | +15 / -1 | +9 / -4 |
+| vultr | +1 / -4 | +27 / -18 |
 
 ### Safety
 
