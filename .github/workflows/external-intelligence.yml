@@ -24,6 +24,9 @@ jobs:
   collect:
     permissions:
       contents: write
+    concurrency:
+      group: magitrickle-data-publish
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
