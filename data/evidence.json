@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T13:57:41Z",
+  "generated_at": "2026-12-05T08:25:23Z",
   "artifacts": {
     "source-audit.json": {
-      "generated_at": "2026-12-04T13:57:41Z",
+      "generated_at": "2026-12-05T08:25:23Z",
       "method": "exact merged address-space intervals; prefix count is secondary",
       "policy": "audit-only; no source disagreement removes or replaces generated CIDRs",
       "sources": {
@@ -10,12 +10,12 @@
           "providers_checked": 20,
           "providers_with_new_coverage": 1,
           "new_coverage_ips": {
-            "4": 150016,
+            "4": 199168,
             "6": 79230580365903566851893362688
           },
           "source_coverage_ips": {
-            "4": 323681024,
-            "6": 213933369949063706826417253646336
+            "4": 323728896,
+            "6": 213933388082951001045854874238976
           }
         },
         "cdn-ip-database": {
@@ -38,8 +38,8 @@
             "6": 0
           },
           "source_coverage_ips": {
-            "4": 207987192,
-            "6": 182729152367290624006682256077226
+            "4": 207997434,
+            "6": 182729153576216443621311430783402
           }
         }
       },
@@ -49,45 +49,45 @@
           "source": "cloud-ip-ranges",
           "status": "OK",
           "source_ref": "https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/aws.txt",
-          "generated_prefixes_total": 6993,
-          "source_prefixes_total": 11568,
+          "generated_prefixes_total": 6992,
+          "source_prefixes_total": 11574,
           "coverage": {
             "4": {
-              "source_prefixes": 8017,
-              "generated_prefixes": 5429,
-              "source_coverage_ips": 102115499,
-              "generated_coverage_ips": 193072790,
-              "overlap_coverage_ips": 102115499,
+              "source_prefixes": 8022,
+              "generated_prefixes": 5430,
+              "source_coverage_ips": 102121901,
+              "generated_coverage_ips": 193073046,
+              "overlap_coverage_ips": 102121901,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             },
             "6": {
-              "source_prefixes": 3551,
-              "generated_prefixes": 1564,
-              "source_coverage_ips": 1772530314889858634900087767053,
-              "generated_coverage_ips": 78082237252288706535458967912448,
-              "overlap_coverage_ips": 1772530314889858634900087767053,
+              "source_prefixes": 3552,
+              "generated_prefixes": 1562,
+              "source_coverage_ips": 1772531523815678249529262473229,
+              "generated_coverage_ips": 78082229998733788847683919675392,
+              "overlap_coverage_ips": 1772531523815678249529262473229,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:26Z"
+          "checked_at": "2026-12-05T08:25:08Z"
         },
         {
           "provider": "aws",
           "source": "cdn-ip-database",
           "status": "OK",
           "source_ref": "cdn-ip-database",
-          "generated_prefixes_total": 6993,
+          "generated_prefixes_total": 6992,
           "source_prefixes_total": 0,
           "coverage": {
             "4": {
               "source_prefixes": 0,
-              "generated_prefixes": 5429,
+              "generated_prefixes": 5430,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 193072790,
+              "generated_coverage_ips": 193073046,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -95,47 +95,47 @@
             },
             "6": {
               "source_prefixes": 0,
-              "generated_prefixes": 1564,
+              "generated_prefixes": 1562,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 78082237252288706535458967912448,
+              "generated_coverage_ips": 78082229998733788847683919675392,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:26Z"
+          "checked_at": "2026-12-05T08:25:09Z"
         },
         {
           "provider": "aws",
           "source": "IPVerse",
           "status": "OK",
           "source_ref": "IPVerse",
-          "generated_prefixes_total": 6993,
-          "source_prefixes_total": 8331,
+          "generated_prefixes_total": 6992,
+          "source_prefixes_total": 8326,
           "coverage": {
             "4": {
-              "source_prefixes": 6856,
-              "generated_prefixes": 5429,
-              "source_coverage_ips": 180650496,
-              "generated_coverage_ips": 193072790,
-              "overlap_coverage_ips": 180650496,
+              "source_prefixes": 6848,
+              "generated_prefixes": 5430,
+              "source_coverage_ips": 180648960,
+              "generated_coverage_ips": 193073046,
+              "overlap_coverage_ips": 180648960,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             },
             "6": {
-              "source_prefixes": 1475,
-              "generated_prefixes": 1564,
-              "source_coverage_ips": 77995650551909027003639256842240,
-              "generated_coverage_ips": 78082237252288706535458967912448,
-              "overlap_coverage_ips": 77995650551909027003639256842240,
+              "source_prefixes": 1478,
+              "generated_prefixes": 1562,
+              "source_coverage_ips": 77995651760834846618268431548416,
+              "generated_coverage_ips": 78082229998733788847683919675392,
+              "overlap_coverage_ips": 77995651760834846618268431548416,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:27Z"
+          "checked_at": "2026-12-05T08:25:09Z"
         },
         {
           "provider": "cloudflare",
@@ -166,7 +166,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:27Z"
+          "checked_at": "2026-12-05T08:25:09Z"
         },
         {
           "provider": "cloudflare",
@@ -197,7 +197,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:27Z"
+          "checked_at": "2026-12-05T08:25:09Z"
         },
         {
           "provider": "cloudflare",
@@ -205,45 +205,45 @@
           "status": "OK",
           "source_ref": "IPVerse",
           "generated_prefixes_total": 1017,
-          "source_prefixes_total": 3592,
+          "source_prefixes_total": 3609,
           "coverage": {
             "4": {
-              "source_prefixes": 1584,
+              "source_prefixes": 1586,
               "generated_prefixes": 893,
-              "source_coverage_ips": 1695232,
+              "source_coverage_ips": 1696000,
               "generated_coverage_ips": 2050896,
-              "overlap_coverage_ips": 1695232,
+              "overlap_coverage_ips": 1696000,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             },
             "6": {
-              "source_prefixes": 2008,
+              "source_prefixes": 2023,
               "generated_prefixes": 124,
-              "source_coverage_ips": 1838576698873614560914267176960,
+              "source_coverage_ips": 1838568236392877258510044233728,
               "generated_coverage_ips": 2783222871960805253609169092608,
-              "overlap_coverage_ips": 1838576698873614560914267176960,
+              "overlap_coverage_ips": 1838568236392877258510044233728,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:27Z"
+          "checked_at": "2026-12-05T08:25:09Z"
         },
         {
           "provider": "hetzner",
           "source": "cloud-ip-ranges",
           "status": "OK",
           "source_ref": "https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/hetzner.txt",
-          "generated_prefixes_total": 4803,
-          "source_prefixes_total": 8534,
+          "generated_prefixes_total": 4807,
+          "source_prefixes_total": 8538,
           "coverage": {
             "4": {
-              "source_prefixes": 7863,
-              "generated_prefixes": 4376,
-              "source_coverage_ips": 6724096,
-              "generated_coverage_ips": 6793728,
-              "overlap_coverage_ips": 6724096,
+              "source_prefixes": 7867,
+              "generated_prefixes": 4380,
+              "source_coverage_ips": 6725120,
+              "generated_coverage_ips": 6794752,
+              "overlap_coverage_ips": 6725120,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
@@ -259,21 +259,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:29Z"
+          "checked_at": "2026-12-05T08:25:11Z"
         },
         {
           "provider": "hetzner",
           "source": "cdn-ip-database",
           "status": "OK",
           "source_ref": "cdn-ip-database",
-          "generated_prefixes_total": 4803,
+          "generated_prefixes_total": 4807,
           "source_prefixes_total": 0,
           "coverage": {
             "4": {
               "source_prefixes": 0,
-              "generated_prefixes": 4376,
+              "generated_prefixes": 4380,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 6793728,
+              "generated_coverage_ips": 6794752,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -290,21 +290,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:29Z"
+          "checked_at": "2026-12-05T08:25:12Z"
         },
         {
           "provider": "hetzner",
           "source": "IPVerse",
           "status": "OK",
           "source_ref": "IPVerse",
-          "generated_prefixes_total": 4803,
+          "generated_prefixes_total": 4807,
           "source_prefixes_total": 95,
           "coverage": {
             "4": {
               "source_prefixes": 88,
-              "generated_prefixes": 4376,
+              "generated_prefixes": 4380,
               "source_coverage_ips": 3695872,
-              "generated_coverage_ips": 6793728,
+              "generated_coverage_ips": 6794752,
               "overlap_coverage_ips": 3695872,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
@@ -321,22 +321,22 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:29Z"
+          "checked_at": "2026-12-05T08:25:12Z"
         },
         {
           "provider": "ovh",
           "source": "cloud-ip-ranges",
           "status": "OK",
           "source_ref": "https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/ovh.txt",
-          "generated_prefixes_total": 2471,
-          "source_prefixes_total": 3530,
+          "generated_prefixes_total": 2481,
+          "source_prefixes_total": 3540,
           "coverage": {
             "4": {
-              "source_prefixes": 2957,
-              "generated_prefixes": 2086,
-              "source_coverage_ips": 5582144,
-              "generated_coverage_ips": 5583168,
-              "overlap_coverage_ips": 5582144,
+              "source_prefixes": 2967,
+              "generated_prefixes": 2096,
+              "source_coverage_ips": 5584960,
+              "generated_coverage_ips": 5585216,
+              "overlap_coverage_ips": 5584960,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
@@ -352,21 +352,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:29Z"
+          "checked_at": "2026-12-05T08:25:12Z"
         },
         {
           "provider": "ovh",
           "source": "cdn-ip-database",
           "status": "OK",
           "source_ref": "cdn-ip-database",
-          "generated_prefixes_total": 2471,
+          "generated_prefixes_total": 2481,
           "source_prefixes_total": 0,
           "coverage": {
             "4": {
               "source_prefixes": 0,
-              "generated_prefixes": 2086,
+              "generated_prefixes": 2096,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 5583168,
+              "generated_coverage_ips": 5585216,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -383,22 +383,22 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:30Z"
+          "checked_at": "2026-12-05T08:25:12Z"
         },
         {
           "provider": "ovh",
           "source": "IPVerse",
           "status": "OK",
           "source_ref": "IPVerse",
-          "generated_prefixes_total": 2471,
-          "source_prefixes_total": 646,
+          "generated_prefixes_total": 2481,
+          "source_prefixes_total": 648,
           "coverage": {
             "4": {
-              "source_prefixes": 629,
-              "generated_prefixes": 2086,
-              "source_coverage_ips": 4756736,
-              "generated_coverage_ips": 5583168,
-              "overlap_coverage_ips": 4756736,
+              "source_prefixes": 631,
+              "generated_prefixes": 2096,
+              "source_coverage_ips": 4757248,
+              "generated_coverage_ips": 5585216,
+              "overlap_coverage_ips": 4757248,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
@@ -414,7 +414,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:30Z"
+          "checked_at": "2026-12-05T08:25:12Z"
         },
         {
           "provider": "akamai",
@@ -445,7 +445,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:30Z"
+          "checked_at": "2026-12-05T08:25:12Z"
         },
         {
           "provider": "akamai",
@@ -476,7 +476,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:30Z"
+          "checked_at": "2026-12-05T08:25:12Z"
         },
         {
           "provider": "akamai",
@@ -507,7 +507,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:30Z"
+          "checked_at": "2026-12-05T08:25:12Z"
         },
         {
           "provider": "digitalocean",
@@ -538,7 +538,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:34Z"
+          "checked_at": "2026-12-05T08:25:16Z"
         },
         {
           "provider": "digitalocean",
@@ -569,7 +569,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:34Z"
+          "checked_at": "2026-12-05T08:25:16Z"
         },
         {
           "provider": "digitalocean",
@@ -600,21 +600,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:34Z"
+          "checked_at": "2026-12-05T08:25:16Z"
         },
         {
           "provider": "microsoft",
           "source": "cloud-ip-ranges",
           "status": "OK",
           "source_ref": "https://raw.githubusercontent.com/disposable/cloud-ip-ranges/master/txt/microsoft-azure.txt",
-          "generated_prefixes_total": 1173,
+          "generated_prefixes_total": 1174,
           "source_prefixes_total": 71069,
           "coverage": {
             "4": {
               "source_prefixes": 49635,
-              "generated_prefixes": 1028,
+              "generated_prefixes": 1029,
               "source_coverage_ips": 65994829,
-              "generated_coverage_ips": 83578240,
+              "generated_coverage_ips": 83578496,
               "overlap_coverage_ips": 65994829,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
@@ -631,21 +631,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:37Z"
+          "checked_at": "2026-12-05T08:25:19Z"
         },
         {
           "provider": "microsoft",
           "source": "cdn-ip-database",
           "status": "OK",
           "source_ref": "cdn-ip-database",
-          "generated_prefixes_total": 1173,
+          "generated_prefixes_total": 1174,
           "source_prefixes_total": 0,
           "coverage": {
             "4": {
               "source_prefixes": 0,
-              "generated_prefixes": 1028,
+              "generated_prefixes": 1029,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 83578240,
+              "generated_coverage_ips": 83578496,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -662,21 +662,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:38Z"
+          "checked_at": "2026-12-05T08:25:20Z"
         },
         {
           "provider": "microsoft",
           "source": "IPVerse",
           "status": "OK",
           "source_ref": "IPVerse",
-          "generated_prefixes_total": 1173,
+          "generated_prefixes_total": 1174,
           "source_prefixes_total": 1381,
           "coverage": {
             "4": {
               "source_prefixes": 1228,
-              "generated_prefixes": 1028,
+              "generated_prefixes": 1029,
               "source_coverage_ips": 83524352,
-              "generated_coverage_ips": 83578240,
+              "generated_coverage_ips": 83578496,
               "overlap_coverage_ips": 83524352,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
@@ -693,7 +693,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:38Z"
+          "checked_at": "2026-12-05T08:25:20Z"
         },
         {
           "provider": "oracle",
@@ -724,7 +724,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:38Z"
+          "checked_at": "2026-12-05T08:25:20Z"
         },
         {
           "provider": "oracle",
@@ -755,7 +755,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:40Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "oracle",
@@ -763,17 +763,17 @@
           "status": "OK",
           "source_ref": "IPVerse",
           "generated_prefixes_total": 1564,
-          "source_prefixes_total": 1574,
+          "source_prefixes_total": 1579,
           "coverage": {
             "4": {
-              "source_prefixes": 1256,
+              "source_prefixes": 1261,
               "generated_prefixes": 1233,
-              "source_coverage_ips": 6076416,
+              "source_coverage_ips": 6125568,
               "generated_coverage_ips": 5941002,
               "overlap_coverage_ips": 5926400,
-              "new_coverage_ips": 150016,
-              "source_coverage_already_present_percent": 97.5312,
-              "new_coverage_percent_of_source": 2.4688
+              "new_coverage_ips": 199168,
+              "source_coverage_already_present_percent": 96.7486,
+              "new_coverage_percent_of_source": 3.2514
             },
             "6": {
               "source_prefixes": 318,
@@ -786,7 +786,7 @@
               "new_coverage_percent_of_source": 5.8696
             }
           },
-          "checked_at": "2026-12-04T13:57:40Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "alibaba",
@@ -817,7 +817,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:40Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "alibaba",
@@ -848,7 +848,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "alibaba",
@@ -856,14 +856,14 @@
           "status": "OK",
           "source_ref": "IPVerse",
           "generated_prefixes_total": 864,
-          "source_prefixes_total": 821,
+          "source_prefixes_total": 820,
           "coverage": {
             "4": {
-              "source_prefixes": 633,
+              "source_prefixes": 632,
               "generated_prefixes": 669,
-              "source_coverage_ips": 21865472,
+              "source_coverage_ips": 21865216,
               "generated_coverage_ips": 21911059,
-              "overlap_coverage_ips": 21865472,
+              "overlap_coverage_ips": 21865216,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
@@ -879,7 +879,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "cdn77",
@@ -910,7 +910,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "cdn77",
@@ -941,7 +941,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "cdn77",
@@ -972,7 +972,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "fastly",
@@ -1003,7 +1003,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "fastly",
@@ -1034,7 +1034,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "fastly",
@@ -1042,7 +1042,7 @@
           "status": "OK",
           "source_ref": "IPVerse",
           "generated_prefixes_total": 97,
-          "source_prefixes_total": 694,
+          "source_prefixes_total": 695,
           "coverage": {
             "4": {
               "source_prefixes": 115,
@@ -1055,31 +1055,31 @@
               "new_coverage_percent_of_source": 0.0
             },
             "6": {
-              "source_prefixes": 579,
+              "source_prefixes": 580,
               "generated_prefixes": 39,
-              "source_coverage_ips": 123980178504758680382817173504,
+              "source_coverage_ips": 123981387430578295011991879680,
               "generated_coverage_ips": 357637734142415363382502752256,
-              "overlap_coverage_ips": 123980178504758680382817173504,
+              "overlap_coverage_ips": 123981387430578295011991879680,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "melbicom",
           "source": "cloud-ip-ranges",
           "status": "OK",
           "source_ref": null,
-          "generated_prefixes_total": 122,
+          "generated_prefixes_total": 121,
           "source_prefixes_total": 0,
           "coverage": {
             "4": {
               "source_prefixes": 0,
-              "generated_prefixes": 103,
+              "generated_prefixes": 102,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 64259,
+              "generated_coverage_ips": 64258,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -1096,21 +1096,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "melbicom",
           "source": "cdn-ip-database",
           "status": "OK",
           "source_ref": "cdn-ip-database",
-          "generated_prefixes_total": 122,
+          "generated_prefixes_total": 121,
           "source_prefixes_total": 0,
           "coverage": {
             "4": {
               "source_prefixes": 0,
-              "generated_prefixes": 103,
+              "generated_prefixes": 102,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 64259,
+              "generated_coverage_ips": 64258,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -1127,21 +1127,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "melbicom",
           "source": "IPVerse",
           "status": "OK",
           "source_ref": "IPVerse",
-          "generated_prefixes_total": 122,
+          "generated_prefixes_total": 121,
           "source_prefixes_total": 135,
           "coverage": {
             "4": {
               "source_prefixes": 116,
-              "generated_prefixes": 103,
+              "generated_prefixes": 102,
               "source_coverage_ips": 64256,
-              "generated_coverage_ips": 64259,
+              "generated_coverage_ips": 64258,
               "overlap_coverage_ips": 64256,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
@@ -1158,7 +1158,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "buyvm",
@@ -1189,7 +1189,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "buyvm",
@@ -1220,7 +1220,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "buyvm",
@@ -1251,21 +1251,21 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "vultr",
           "source": "cloud-ip-ranges",
           "status": "OK",
           "source_ref": null,
-          "generated_prefixes_total": 1222,
+          "generated_prefixes_total": 1220,
           "source_prefixes_total": 0,
           "coverage": {
             "4": {
               "source_prefixes": 0,
               "generated_prefixes": 968,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 1637377,
+              "generated_coverage_ips": 1637632,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -1273,30 +1273,30 @@
             },
             "6": {
               "source_prefixes": 0,
-              "generated_prefixes": 254,
+              "generated_prefixes": 252,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 8737968335224546690016925974528,
+              "generated_coverage_ips": 8737958663817989772983528325120,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "vultr",
           "source": "cdn-ip-database",
           "status": "OK",
           "source_ref": "cdn-ip-database",
-          "generated_prefixes_total": 1222,
+          "generated_prefixes_total": 1220,
           "source_prefixes_total": 0,
           "coverage": {
             "4": {
               "source_prefixes": 0,
               "generated_prefixes": 968,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 1637377,
+              "generated_coverage_ips": 1637632,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -1304,47 +1304,47 @@
             },
             "6": {
               "source_prefixes": 0,
-              "generated_prefixes": 254,
+              "generated_prefixes": 252,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 8737968335224546690016925974528,
+              "generated_coverage_ips": 8737958663817989772983528325120,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "vultr",
           "source": "IPVerse",
           "status": "OK",
           "source_ref": "IPVerse",
-          "generated_prefixes_total": 1222,
-          "source_prefixes_total": 1000,
+          "generated_prefixes_total": 1220,
+          "source_prefixes_total": 1001,
           "coverage": {
             "4": {
-              "source_prefixes": 850,
+              "source_prefixes": 849,
               "generated_prefixes": 968,
-              "source_coverage_ips": 1601536,
-              "generated_coverage_ips": 1637377,
-              "overlap_coverage_ips": 1601536,
+              "source_coverage_ips": 1600512,
+              "generated_coverage_ips": 1637632,
+              "overlap_coverage_ips": 1600512,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             },
             "6": {
-              "source_prefixes": 150,
-              "generated_prefixes": 254,
-              "source_coverage_ips": 8732073612928105758161058660352,
-              "generated_coverage_ips": 8737968335224546690016925974528,
-              "overlap_coverage_ips": 8732073612928105758161058660352,
+              "source_prefixes": 152,
+              "generated_prefixes": 252,
+              "source_coverage_ips": 8732097791444498050744552783872,
+              "generated_coverage_ips": 8737958663817989772983528325120,
+              "overlap_coverage_ips": 8732097791444498050744552783872,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "contabo",
@@ -1375,7 +1375,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "contabo",
@@ -1406,7 +1406,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "contabo",
@@ -1437,7 +1437,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "scaleway",
@@ -1468,7 +1468,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "scaleway",
@@ -1499,7 +1499,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "scaleway",
@@ -1530,7 +1530,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "gcore",
@@ -1544,7 +1544,7 @@
               "source_prefixes": 360,
               "generated_prefixes": 510,
               "source_coverage_ips": 6256,
-              "generated_coverage_ips": 195468,
+              "generated_coverage_ips": 195723,
               "overlap_coverage_ips": 6256,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
@@ -1561,7 +1561,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "gcore",
@@ -1575,7 +1575,7 @@
               "source_prefixes": 0,
               "generated_prefixes": 510,
               "source_coverage_ips": 0,
-              "generated_coverage_ips": 195468,
+              "generated_coverage_ips": 195723,
               "overlap_coverage_ips": 0,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 0.0,
@@ -1592,7 +1592,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "gcore",
@@ -1600,14 +1600,14 @@
           "status": "OK",
           "source_ref": "IPVerse",
           "generated_prefixes_total": 721,
-          "source_prefixes_total": 553,
+          "source_prefixes_total": 554,
           "coverage": {
             "4": {
-              "source_prefixes": 505,
+              "source_prefixes": 506,
               "generated_prefixes": 510,
-              "source_coverage_ips": 188160,
-              "generated_coverage_ips": 195468,
-              "overlap_coverage_ips": 188160,
+              "source_coverage_ips": 188416,
+              "generated_coverage_ips": 195723,
+              "overlap_coverage_ips": 188416,
               "new_coverage_ips": 0,
               "source_coverage_already_present_percent": 100.0,
               "new_coverage_percent_of_source": 0.0
@@ -1623,7 +1623,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "backblaze",
@@ -1654,7 +1654,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "backblaze",
@@ -1685,7 +1685,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "backblaze",
@@ -1716,7 +1716,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "telegram",
@@ -1747,7 +1747,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "telegram",
@@ -1778,7 +1778,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "telegram",
@@ -1809,7 +1809,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "twitter",
@@ -1840,7 +1840,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "twitter",
@@ -1871,7 +1871,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         },
         {
           "provider": "twitter",
@@ -1902,7 +1902,7 @@
               "new_coverage_percent_of_source": 0.0
             }
           },
-          "checked_at": "2026-12-04T13:57:41Z"
+          "checked_at": "2026-12-05T08:25:23Z"
         }
       ]
     },
@@ -1916,59 +1916,59 @@
       ],
       "record_type": "updates",
       "window_hours": 0.5,
-      "generated_at": "2026-12-03T15:18:07.411450+00:00",
+      "generated_at": "2026-12-04T13:29:03.213470+00:00",
       "sample_size": 12,
       "files_selected": 12,
       "files_parsed": 12,
-      "elements_observed": 58323,
+      "elements_observed": 65954,
       "results": [
         {
           "provider": "aws",
           "asn": "8987",
-          "prefixes": 100,
-          "peers": 116,
+          "prefixes": 1,
+          "peers": 37,
           "observed": true
         },
         {
           "provider": "aws",
           "asn": "14618",
-          "prefixes": 1531,
-          "peers": 118,
+          "prefixes": 3,
+          "peers": 98,
           "observed": true
         },
         {
           "provider": "aws",
           "asn": "16509",
-          "prefixes": 5493,
-          "peers": 150,
+          "prefixes": 3306,
+          "peers": 151,
           "observed": true
         },
         {
           "provider": "aws",
           "asn": "214101",
-          "prefixes": 46,
-          "peers": 109,
+          "prefixes": 45,
+          "peers": 127,
           "observed": true
         },
         {
           "provider": "cloudflare",
           "asn": "13335",
-          "prefixes": 788,
-          "peers": 147,
+          "prefixes": 2964,
+          "peers": 120,
           "observed": true
         },
         {
           "provider": "cloudflare",
           "asn": "14789",
-          "prefixes": 207,
-          "peers": 72,
+          "prefixes": 250,
+          "peers": 38,
           "observed": true
         },
         {
           "provider": "cloudflare",
           "asn": "132892",
-          "prefixes": 1,
-          "peers": 1,
+          "prefixes": 30,
+          "peers": 2,
           "observed": true
         },
         {
@@ -1982,32 +1982,32 @@
           "provider": "cloudflare",
           "asn": "139242",
           "prefixes": 2,
-          "peers": 2,
+          "peers": 3,
           "observed": true
         },
         {
           "provider": "cloudflare",
           "asn": "202623",
-          "prefixes": 3,
+          "prefixes": 23,
           "peers": 1,
           "observed": true
         },
         {
           "provider": "cloudflare",
           "asn": "203898",
-          "prefixes": 0,
-          "peers": 0,
-          "observed": false
+          "prefixes": 2,
+          "peers": 2,
+          "observed": true
         },
         {
           "provider": "cloudflare",
           "asn": "209242",
-          "prefixes": 1,
-          "peers": 1,
+          "prefixes": 279,
+          "peers": 5,
           "observed": true
         }
       ],
-      "healthy_asns": 10,
+      "healthy_asns": 11,
       "partial": false,
       "warnings": []
     }
