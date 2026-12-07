@@ -1,19 +1,26 @@
 {
   "provider": "gcore",
   "added": {
-    "ipv4": 0,
+    "ipv4": 1,
     "ipv6": 0
   },
   "removed": {
-    "ipv4": 0,
-    "ipv6": 0
+    "ipv4": 1,
+    "ipv6": 2
   },
   "sample_added": {
-    "ipv4": [],
+    "ipv4": [
+      "80.15.248.2/31"
+    ],
     "ipv6": []
   },
   "sample_removed": {
-    "ipv4": [],
-    "ipv6": []
+    "ipv4": [
+      "80.15.248.0/30"
+    ],
+    "ipv6": [
+      "2a01:c9c0:c026::1/128",
+      "2a01:c9c0:c026::3/128"
+    ]
   }
 }
