@@ -30,8 +30,8 @@ gcore,509,209,official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE
 backblaze,6,1,static+cloud-ip-ranges,OK,0,0,0
 telegram,8,4,official+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status,OK,0,0,0
 twitter,10,4,RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status,OK,0,0,0`  
-**Отчёт сформирован:** `2026-12-07T08:56:54Z`  
-**Исходный commit:** `44708d61550cc650a435a4caa26d318aea8a6da3`  
+**Отчёт сформирован:** `2026-12-08T02:34:57Z`  
+**Исходный commit:** `a5d0dfb5dbd01f7f5233b7aa0e95ddb2a784e312`  
 **Последний известный рабочий commit:** `02fb5c2bb37d92bd05cec9119269407292c28b9c`
 
 ## Данные
