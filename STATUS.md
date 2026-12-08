@@ -2,7 +2,7 @@
 
 ## 🟢 HEALTHY
 
-**Публикация:** `published`  
+**Публикация:** `held`  
 **Последнее обновление данных:** `Updated: 2026-12-07 08:45:32 UTC
 ALL IPv4: 17974
 ALL IPv6: 4018
@@ -30,8 +30,8 @@ gcore,509,209,official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE
 backblaze,6,1,static+cloud-ip-ranges,OK,0,0,0
 telegram,8,4,official+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status,OK,0,0,0
 twitter,10,4,RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status,OK,0,0,0`  
-**Отчёт сформирован:** `2026-12-08T02:34:57Z`  
-**Исходный commit:** `a5d0dfb5dbd01f7f5233b7aa0e95ddb2a784e312`  
+**Отчёт сформирован:** `2026-12-08T02:40:46Z`  
+**Исходный commit:** `10a54d62ef2f649ef3a6e2b42df73762b551e87a`  
 **Последний известный рабочий commit:** `02fb5c2bb37d92bd05cec9119269407292c28b9c`
 
 ## Данные
@@ -48,5 +48,9 @@ twitter,10,4,RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status,OK,0,0,0`
 
 - Rollback guard: **PASS**
 - Checksums: **available**
+
+## Последний сбой
+
+`https://github.com/avgustvishne/CDN-Cloud-MagiTrickle/actions/runs/47967863860 (conclusion: failure, run: 47967863860)`
 
 Машиночитаемый статус: [`data/status.json`](data/status.json)
