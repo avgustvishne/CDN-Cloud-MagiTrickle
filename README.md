@@ -51,7 +51,7 @@
 
 | Провайдер | IPv4 | IPv6 | Состояние |
 |---|:---:|:---:|---|
-| Akamai | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/akamai-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/akamai-v6.txt) | 🟢 OK · обновлено |
+| Akamai | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/akamai-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/akamai-v6.txt) | 🟢 OK · без изменений |
 | Alibaba Cloud | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/alibaba-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/alibaba-v6.txt) | 🟢 OK · обновлено |
 | AWS | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/aws-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/aws-v6.txt) | 🟢 OK · обновлено |
 | Backblaze | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/backblaze-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/backblaze-v6.txt) | 🟢 OK · без изменений |
@@ -73,7 +73,7 @@
 | Vultr | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/vultr-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/vultr-v6.txt) | 🟢 OK · обновлено |
 
 > 🟢 OK = опубликовано нормально · 🟡 PARTIAL/FILTERED = опубликовано с предупреждением · 🛡️ старая версия = сработала защита от плохого обновления.
-> Последняя проверка: 9 декабря 2026 г., 03:08 МСК · [машиночитаемый отчёт](data/provider-health.json)
+> Последняя проверка: 9 декабря 2026 г., 15:08 МСК · [машиночитаемый отчёт](data/provider-health.json)
 <!-- PROVIDER-HEALTH:END -->
 
 <!-- AUTO-STATS:START -->
@@ -81,20 +81,20 @@
 
 | Набор | IPv4 | IPv6 |
 |---|---:|---:|
-| **FULL** | **17 995 CIDR** | **4 030 CIDR** |
-| **BALANCED** | **9 485 CIDR** | **1 741 CIDR** |
-| **PERFORMANCE** | **2 248 CIDR** | **667 CIDR** |
-| **MINIMAL** | **1 992 CIDR** | **652 CIDR** |
+| **FULL** | **18 004 CIDR** | **4 027 CIDR** |
+| **BALANCED** | **9 495 CIDR** | **1 738 CIDR** |
+| **PERFORMANCE** | **2 249 CIDR** | **667 CIDR** |
+| **MINIMAL** | **1 993 CIDR** | **652 CIDR** |
 | **STABLE** | **17 963 CIDR** | **4 017 CIDR** |
-| **CDN** | **1 992 CIDR** | **652 CIDR** |
-| **CLOUD** | **9 300 CIDR** | **2 372 CIDR** |
-| **VIDEO** | **7 617 CIDR** | **2 116 CIDR** |
-| **VPN** | **8 409 CIDR** | **1 351 CIDR** |
+| **CDN** | **1 993 CIDR** | **652 CIDR** |
+| **CLOUD** | **9 304 CIDR** | **2 372 CIDR** |
+| **VIDEO** | **7 623 CIDR** | **2 116 CIDR** |
+| **VPN** | **8 417 CIDR** | **1 348 CIDR** |
 | **MESSAGING** | **18 CIDR** | **8 CIDR** |
-| **ASN ALL** | **13 220 CIDR** | **4 844 CIDR** |
-| **ALL-CLOUD** | **9 319 CIDR** | **2 372 CIDR** |
+| **ASN ALL** | **13 222 CIDR** | **4 845 CIDR** |
+| **ALL-CLOUD** | **9 323 CIDR** | **2 372 CIDR** |
 
-**Обновлено:** 9 декабря 2026, 00:08 UTC · [полная статистика](data/statistics.json)
+**Обновлено:** 9 декабря 2026, 12:08 UTC · [полная статистика](data/statistics.json)
 
 > Статистика рассчитывается из опубликованных нормализованных CIDR-файлов после успешного прохождения проверок.
 <!-- AUTO-STATS:END -->
