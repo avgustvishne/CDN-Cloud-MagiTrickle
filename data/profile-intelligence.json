@@ -11,9 +11,9 @@
   },
   "profiles": {
     "minimal-v4": {
-      "prefixes": 2001,
-      "coverage_ips": 17430835,
-      "coverage_per_prefix": 8711,
+      "prefixes": 2003,
+      "coverage_ips": 17431347,
+      "coverage_per_prefix": 8702,
       "average_prefixlen": 23.71,
       "providers": [
         "cloudflare",
@@ -24,13 +24,13 @@
       ]
     },
     "performance-v4": {
-      "prefixes": 2258,
-      "coverage_ips": 21201971,
-      "coverage_per_prefix": 9389,
+      "prefixes": 2261,
+      "coverage_ips": 21203507,
+      "coverage_per_prefix": 9377,
       "average_prefixlen": 23.35,
-      "new_coverage_ips": 3771136,
-      "overlap_ips": 17430835,
-      "previous_coverage_ips": 17430835,
+      "new_coverage_ips": 3772160,
+      "overlap_ips": 17431347,
+      "previous_coverage_ips": 17431347,
       "is_superset": true,
       "providers": [
         "cloudflare",
@@ -43,13 +43,13 @@
       ]
     },
     "balanced-v4": {
-      "prefixes": 9526,
-      "coverage_ips": 35210867,
-      "coverage_per_prefix": 3696,
+      "prefixes": 9528,
+      "coverage_ips": 35213939,
+      "coverage_per_prefix": 3695,
       "average_prefixlen": 23.24,
-      "new_coverage_ips": 14008896,
-      "overlap_ips": 21201971,
-      "previous_coverage_ips": 21201971,
+      "new_coverage_ips": 14010432,
+      "overlap_ips": 21203507,
+      "previous_coverage_ips": 21203507,
       "is_superset": true,
       "providers": [
         "cloudflare",
@@ -65,13 +65,13 @@
       ]
     },
     "full-v4": {
-      "prefixes": 18039,
-      "coverage_ips": 340554920,
-      "coverage_per_prefix": 18878,
+      "prefixes": 18027,
+      "coverage_ips": 340553896,
+      "coverage_per_prefix": 18891,
       "average_prefixlen": 22.41,
-      "new_coverage_ips": 305344053,
-      "overlap_ips": 35210867,
-      "previous_coverage_ips": 35210867,
+      "new_coverage_ips": 305339957,
+      "overlap_ips": 35213939,
+      "previous_coverage_ips": 35213939,
       "is_superset": true,
       "providers": [
         "akamai",
@@ -97,10 +97,10 @@
       ]
     },
     "minimal-v6": {
-      "prefixes": 652,
-      "coverage_ips": 27177461210875043402011012759731,
-      "coverage_per_prefix": 41683222716066017487746952085,
-      "average_prefixlen": 67.11,
+      "prefixes": 654,
+      "coverage_ips": 27177463628726682631269362172083,
+      "coverage_per_prefix": 41555754783985753258821654697,
+      "average_prefixlen": 67.05,
       "providers": [
         "cloudflare",
         "akamai",
@@ -110,13 +110,13 @@
       ]
     },
     "performance-v6": {
-      "prefixes": 668,
-      "coverage_ips": 27257025454767160606515125026995,
-      "coverage_per_prefix": 40803930321507725458854977585,
-      "average_prefixlen": 66.61,
+      "prefixes": 670,
+      "coverage_ips": 27257027872618799835773474439347,
+      "coverage_per_prefix": 40682131153162387814587275282,
+      "average_prefixlen": 66.55,
       "new_coverage_ips": 79564243892117204504112267264,
-      "overlap_ips": 27177461210875043402011012759731,
-      "previous_coverage_ips": 27177461210875043402011012759731,
+      "overlap_ips": 27177463628726682631269362172083,
+      "previous_coverage_ips": 27177463628726682631269362172083,
       "is_superset": true,
       "providers": [
         "cloudflare",
@@ -130,12 +130,12 @@
     },
     "balanced-v6": {
       "prefixes": 1743,
-      "coverage_ips": 104849985234014193861318104055987,
-      "coverage_per_prefix": 60154896864035682077635171575,
-      "average_prefixlen": 51.82,
-      "new_coverage_ips": 77592959779247033254802979028992,
-      "overlap_ips": 27257025454767160606515125026995,
-      "previous_coverage_ips": 27257025454767160606515125026995,
+      "coverage_ips": 104849988860791652705205628174515,
+      "coverage_per_prefix": 60154898944803013600232718401,
+      "average_prefixlen": 51.81,
+      "new_coverage_ips": 77592960988172852869432153735168,
+      "overlap_ips": 27257027872618799835773474439347,
+      "previous_coverage_ips": 27257027872618799835773474439347,
       "is_superset": true,
       "providers": [
         "cloudflare",
@@ -151,13 +151,13 @@
       ]
     },
     "full-v6": {
-      "prefixes": 4022,
-      "coverage_ips": 286281992240022992124207739961539,
-      "coverage_per_prefix": 71179013485833662885183426146,
+      "prefixes": 4019,
+      "coverage_ips": 286281971688284058675511769956547,
+      "coverage_per_prefix": 71232140255855700093434130369,
       "average_prefixlen": 48.72,
-      "new_coverage_ips": 181432007006008798262889635905552,
-      "overlap_ips": 104849985234014193861318104055987,
-      "previous_coverage_ips": 104849985234014193861318104055987,
+      "new_coverage_ips": 181431982827492405970306141782032,
+      "overlap_ips": 104849988860791652705205628174515,
+      "previous_coverage_ips": 104849988860791652705205628174515,
       "is_superset": true,
       "providers": [
         "akamai",
@@ -190,20 +190,20 @@
     "profiles": {
       "stable-v4": {
         "previous_prefixes": 17963,
-        "retained_prefixes": 17910,
-        "retention_ratio": 0.9995324102203544,
+        "retained_prefixes": 17885,
+        "retention_ratio": 0.9995106090344067,
         "previous_coverage_ips": 340417956,
-        "retained_coverage_ips": 340395680,
-        "retention_coverage_ratio": 0.999934562793744,
+        "retained_coverage_ips": 340387232,
+        "retention_coverage_ratio": 0.9999097462414703,
         "bootstrap": false
       },
       "stable-v6": {
         "previous_prefixes": 4017,
-        "retained_prefixes": 3984,
-        "retention_ratio": 0.9976554744983565,
+        "retained_prefixes": 3977,
+        "retention_ratio": 0.9976554321015468,
         "previous_coverage_ips": 288938818474245016061361302536386,
-        "retained_coverage_ips": 285610796808554947027968328728767,
-        "retention_coverage_ratio": 0.9884819157105167,
+        "retained_coverage_ips": 285610764167557817432980611662015,
+        "retention_coverage_ratio": 0.9884818027419744,
         "bootstrap": false
       }
     }
