@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-17T06:29:35Z",
+  "checked_at": "2026-12-17T18:32:19Z",
   "source_of_truth": "published provider CIDR files + audit.csv + provider diff reports",
   "providers": [
     {
@@ -42,13 +42,13 @@
       "status": "OK",
       "health": "healthy",
       "freshness": "updated",
-      "ipv4": 675,
+      "ipv4": 674,
       "ipv6": 195,
-      "previous_ipv4": 674,
+      "previous_ipv4": 675,
       "previous_ipv6": 195,
       "change": {
-        "added_ipv4": 2,
-        "removed_ipv4": 1,
+        "added_ipv4": 1,
+        "removed_ipv4": 2,
         "added_ipv6": 0,
         "removed_ipv6": 0
       },
@@ -58,8 +58,8 @@
         "ipv4": {
           "path": "data/alibaba-v4.txt",
           "exists": true,
-          "sha256": "1c56eb9e3fea878e6085532896b5d4de192b6328f18d3a4878f9dbc5fbacb490",
-          "cidr_count": 675
+          "sha256": "c9d014abf51c7141d112222fab01eaf21f100b6bd9c745ebe0b87649d8fcfd8c",
+          "cidr_count": 674
         },
         "ipv6": {
           "path": "data/alibaba-v6.txt",
@@ -75,15 +75,15 @@
       "status": "OK",
       "health": "healthy",
       "freshness": "updated",
-      "ipv4": 5459,
+      "ipv4": 5461,
       "ipv6": 1563,
-      "previous_ipv4": 5431,
-      "previous_ipv6": 1557,
+      "previous_ipv4": 5459,
+      "previous_ipv6": 1563,
       "change": {
-        "added_ipv4": 31,
-        "removed_ipv4": 3,
-        "added_ipv6": 15,
-        "removed_ipv6": 9
+        "added_ipv4": 2,
+        "removed_ipv4": 0,
+        "added_ipv6": 0,
+        "removed_ipv6": 0
       },
       "errors": 0,
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -91,8 +91,8 @@
         "ipv4": {
           "path": "data/aws-v4.txt",
           "exists": true,
-          "sha256": "5a440ff22018caa01ec90098db8e7968264abdfca56f651f7d2302cfc854a5ed",
-          "cidr_count": 5459
+          "sha256": "22ee134caa1a705b3758aa38c9ace8830d5a43412f45dd96e07b1fbfd0561cd2",
+          "cidr_count": 5461
         },
         "ipv6": {
           "path": "data/aws-v6.txt",
@@ -185,7 +185,7 @@
         "removed_ipv6": 0
       },
       "errors": 0,
-      "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
+      "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "files": {
         "ipv4": {
           "path": "data/cdn77-v4.txt",
@@ -206,13 +206,13 @@
       "display_name": "Cloudflare",
       "status": "OK",
       "health": "healthy",
-      "freshness": "updated",
+      "freshness": "unchanged",
       "ipv4": 901,
       "ipv6": 125,
-      "previous_ipv4": 899,
+      "previous_ipv4": 901,
       "previous_ipv6": 125,
       "change": {
-        "added_ipv4": 2,
+        "added_ipv4": 0,
         "removed_ipv4": 0,
         "added_ipv6": 0,
         "removed_ipv6": 0
@@ -338,16 +338,16 @@
       "display_name": "Gcore",
       "status": "FILTERED",
       "health": "warning",
-      "freshness": "updated",
+      "freshness": "unchanged",
       "ipv4": 503,
       "ipv6": 213,
-      "previous_ipv4": 505,
-      "previous_ipv6": 214,
+      "previous_ipv4": 503,
+      "previous_ipv6": 213,
       "change": {
-        "added_ipv4": 1,
-        "removed_ipv4": 3,
+        "added_ipv4": 0,
+        "removed_ipv4": 0,
         "added_ipv6": 0,
-        "removed_ipv6": 1
+        "removed_ipv6": 0
       },
       "errors": 0,
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -371,14 +371,14 @@
       "display_name": "Hetzner",
       "status": "OK",
       "health": "healthy",
-      "freshness": "updated",
+      "freshness": "unchanged",
       "ipv4": 4353,
       "ipv6": 419,
-      "previous_ipv4": 4350,
+      "previous_ipv4": 4353,
       "previous_ipv6": 419,
       "change": {
-        "added_ipv4": 4,
-        "removed_ipv4": 1,
+        "added_ipv4": 0,
+        "removed_ipv4": 0,
         "added_ipv6": 0,
         "removed_ipv6": 0
       },
@@ -437,13 +437,13 @@
       "display_name": "Microsoft Azure",
       "status": "OK",
       "health": "healthy",
-      "freshness": "unchanged",
-      "ipv4": 1036,
+      "freshness": "updated",
+      "ipv4": 1037,
       "ipv6": 145,
       "previous_ipv4": 1036,
       "previous_ipv6": 145,
       "change": {
-        "added_ipv4": 0,
+        "added_ipv4": 1,
         "removed_ipv4": 0,
         "added_ipv6": 0,
         "removed_ipv6": 0
@@ -454,8 +454,8 @@
         "ipv4": {
           "path": "data/microsoft-v4.txt",
           "exists": true,
-          "sha256": "2223f0d145622c77fdcf161f5d13c07bb0ac319afbd05ca35db48c91135cd30b",
-          "cidr_count": 1036
+          "sha256": "247dcbc31002b115e536e3ae4ee6225f3096bf3b3618caee12f49279240c8b6e",
+          "cidr_count": 1037
         },
         "ipv6": {
           "path": "data/microsoft-v6.txt",
@@ -504,15 +504,15 @@
       "status": "OK",
       "health": "healthy",
       "freshness": "updated",
-      "ipv4": 2171,
+      "ipv4": 2172,
       "ipv6": 423,
-      "previous_ipv4": 2166,
-      "previous_ipv6": 422,
+      "previous_ipv4": 2171,
+      "previous_ipv6": 423,
       "change": {
-        "added_ipv4": 5,
-        "removed_ipv4": 0,
-        "added_ipv6": 2,
-        "removed_ipv6": 1
+        "added_ipv4": 2,
+        "removed_ipv4": 1,
+        "added_ipv6": 0,
+        "removed_ipv6": 0
       },
       "errors": 0,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -520,8 +520,8 @@
         "ipv4": {
           "path": "data/ovh-v4.txt",
           "exists": true,
-          "sha256": "5d5d956fe9b78b22a3d91cff96036ac2327129bb81fe7f2ea379045f849aef2a",
-          "cidr_count": 2171
+          "sha256": "4ae600b7e4034108d1e642578c28126cf6a9cd57f8afad3de9d8b16845ead379",
+          "cidr_count": 2172
         },
         "ipv6": {
           "path": "data/ovh-v6.txt",
@@ -637,14 +637,14 @@
       "health": "healthy",
       "freshness": "updated",
       "ipv4": 1031,
-      "ipv6": 776,
+      "ipv6": 680,
       "previous_ipv4": 1031,
-      "previous_ipv6": 839,
+      "previous_ipv6": 776,
       "change": {
         "added_ipv4": 0,
         "removed_ipv4": 0,
-        "added_ipv6": 15,
-        "removed_ipv6": 78
+        "added_ipv6": 20,
+        "removed_ipv6": 116
       },
       "errors": 0,
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
@@ -658,8 +658,8 @@
         "ipv6": {
           "path": "data/vultr-v6.txt",
           "exists": true,
-          "sha256": "28fb653c3dd9c2017e39c9b3fc14c53473a9c556bc7883a846e415444743cc85",
-          "cidr_count": 776
+          "sha256": "5b313662dc307af00cf8c6924458d3fce261afc17daf4d0e47ca922614892879",
+          "cidr_count": 680
         }
       }
     }
@@ -671,7 +671,7 @@
     "protected": 1,
     "problem": 0,
     "missing": 0,
-    "updated": 7,
-    "unchanged": 12
+    "updated": 5,
+    "unchanged": 14
   }
 }
