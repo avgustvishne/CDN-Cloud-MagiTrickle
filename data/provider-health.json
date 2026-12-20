@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "checked_at": "2026-12-20T05:37:09Z",
+  "checked_at": "2026-12-20T17:49:23Z",
   "source_of_truth": "published provider CIDR files + audit.csv + provider diff reports",
   "providers": [
     {
@@ -41,14 +41,14 @@
       "display_name": "Alibaba Cloud",
       "status": "OK",
       "health": "healthy",
-      "freshness": "updated",
+      "freshness": "unchanged",
       "ipv4": 673,
       "ipv6": 195,
-      "previous_ipv4": 675,
+      "previous_ipv4": 673,
       "previous_ipv6": 195,
       "change": {
-        "added_ipv4": 1,
-        "removed_ipv4": 3,
+        "added_ipv4": 0,
+        "removed_ipv4": 0,
         "added_ipv6": 0,
         "removed_ipv6": 0
       },
@@ -76,14 +76,14 @@
       "health": "healthy",
       "freshness": "updated",
       "ipv4": 5456,
-      "ipv6": 1566,
-      "previous_ipv4": 5455,
+      "ipv6": 1567,
+      "previous_ipv4": 5456,
       "previous_ipv6": 1566,
       "change": {
-        "added_ipv4": 2,
-        "removed_ipv4": 1,
-        "added_ipv6": 2,
-        "removed_ipv6": 2
+        "added_ipv4": 0,
+        "removed_ipv4": 0,
+        "added_ipv6": 5,
+        "removed_ipv6": 4
       },
       "errors": 0,
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -97,8 +97,8 @@
         "ipv6": {
           "path": "data/aws-v6.txt",
           "exists": true,
-          "sha256": "bdb70660dd79d6a5025aeba8d2e0150f7a8b5fc75ec22ae9797c55e2ef8042a3",
-          "cidr_count": 1566
+          "sha256": "735b9f11268938224b4c57c51eee8cd7afe96b403da47b3968f2ae277913192e",
+          "cidr_count": 1567
         }
       }
     },
@@ -471,13 +471,13 @@
       "status": "KEEP_OLD_PARTIAL",
       "health": "protected",
       "freshness": "protected",
-      "ipv4": 1253,
+      "ipv4": 1254,
       "ipv6": 331,
       "previous_ipv4": 1233,
       "previous_ipv6": 331,
       "change": {
-        "added_ipv4": 127,
-        "removed_ipv4": 107,
+        "added_ipv4": 132,
+        "removed_ipv4": 111,
         "added_ipv6": 0,
         "removed_ipv6": 0
       },
@@ -504,14 +504,14 @@
       "status": "OK",
       "health": "healthy",
       "freshness": "updated",
-      "ipv4": 2112,
+      "ipv4": 2115,
       "ipv6": 439,
-      "previous_ipv4": 2114,
-      "previous_ipv6": 437,
+      "previous_ipv4": 2112,
+      "previous_ipv6": 439,
       "change": {
-        "added_ipv4": 2,
-        "removed_ipv4": 4,
-        "added_ipv6": 2,
+        "added_ipv4": 3,
+        "removed_ipv4": 0,
+        "added_ipv6": 0,
         "removed_ipv6": 0
       },
       "errors": 0,
@@ -520,8 +520,8 @@
         "ipv4": {
           "path": "data/ovh-v4.txt",
           "exists": true,
-          "sha256": "58144f6aa645c060e185f15ef9cd460296b01175855f6f65d4179f817d4ee610",
-          "cidr_count": 2112
+          "sha256": "b468b23cb9f15bf42a9ef8ac9bb40a3573b6a93fc42cd39658f9f44dbfd3258c",
+          "cidr_count": 2115
         },
         "ipv6": {
           "path": "data/ovh-v6.txt",
@@ -637,14 +637,14 @@
       "health": "healthy",
       "freshness": "updated",
       "ipv4": 1031,
-      "ipv6": 290,
+      "ipv6": 289,
       "previous_ipv4": 1031,
-      "previous_ipv6": 293,
+      "previous_ipv6": 290,
       "change": {
         "added_ipv4": 0,
         "removed_ipv4": 0,
-        "added_ipv6": 12,
-        "removed_ipv6": 15
+        "added_ipv6": 11,
+        "removed_ipv6": 12
       },
       "errors": 0,
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
@@ -658,8 +658,8 @@
         "ipv6": {
           "path": "data/vultr-v6.txt",
           "exists": true,
-          "sha256": "118e2c2b8a94a4930c4c8fc6c0ba7c853363e34ef2d75f9829e1184603220081",
-          "cidr_count": 290
+          "sha256": "ee97e1ebcc98f32e8e25a7b1f398b652b063136418fa2fe088b7f0a551376bd0",
+          "cidr_count": 289
         }
       }
     }
@@ -671,7 +671,7 @@
     "protected": 1,
     "problem": 0,
     "missing": 0,
-    "updated": 4,
-    "unchanged": 15
+    "updated": 3,
+    "unchanged": 16
   }
 }
