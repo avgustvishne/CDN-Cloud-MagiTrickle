@@ -62,7 +62,7 @@
 | DigitalOcean | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/digitalocean-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/digitalocean-v6.txt) | 🟢 OK · без изменений |
 | Fastly | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/fastly-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/fastly-v6.txt) | 🟢 OK · без изменений |
 | Gcore | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/gcore-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/gcore-v6.txt) | 🟡 FILTERED |
-| Hetzner | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/hetzner-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/hetzner-v6.txt) | 🟢 OK · обновлено |
+| Hetzner | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/hetzner-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/hetzner-v6.txt) | 🟢 OK · без изменений |
 | Melbicom | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/melbicom-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/melbicom-v6.txt) | 🟢 OK · без изменений |
 | Microsoft Azure | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/microsoft-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/microsoft-v6.txt) | 🟢 OK · без изменений |
 | Oracle Cloud | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/oracle-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/oracle-v6.txt) | 🛡️ старая версия |
@@ -73,7 +73,7 @@
 | Vultr | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/vultr-v4.txt) | [скачать](https://raw.githubusercontent.com/avgustvishne/CDN-Cloud-MagiTrickle/main/data/vultr-v6.txt) | 🟢 OK · обновлено |
 
 > 🟢 OK = опубликовано нормально · 🟡 PARTIAL/FILTERED = опубликовано с предупреждением · 🛡️ старая версия = сработала защита от плохого обновления.
-> Последняя проверка: 21 декабря 2026 г., 09:17 МСК · [машиночитаемый отчёт](data/provider-health.json)
+> Последняя проверка: 22 декабря 2026 г., 00:36 МСК · [машиночитаемый отчёт](data/provider-health.json)
 <!-- PROVIDER-HEALTH:END -->
 
 <!-- AUTO-STATS:START -->
@@ -81,20 +81,20 @@
 
 | Набор | IPv4 | IPv6 |
 |---|---:|---:|
-| **FULL** | **18 130 CIDR** | **4 116 CIDR** |
-| **BALANCED** | **9 590 CIDR** | **1 822 CIDR** |
-| **PERFORMANCE** | **2 249 CIDR** | **673 CIDR** |
-| **MINIMAL** | **1 990 CIDR** | **657 CIDR** |
+| **FULL** | **18 120 CIDR** | **4 114 CIDR** |
+| **BALANCED** | **9 593 CIDR** | **1 826 CIDR** |
+| **PERFORMANCE** | **2 250 CIDR** | **673 CIDR** |
+| **MINIMAL** | **1 991 CIDR** | **657 CIDR** |
 | **STABLE** | **18 123 CIDR** | **4 111 CIDR** |
-| **CDN** | **1 990 CIDR** | **657 CIDR** |
-| **CLOUD** | **9 343 CIDR** | **2 379 CIDR** |
-| **VIDEO** | **7 651 CIDR** | **2 125 CIDR** |
-| **VPN** | **8 507 CIDR** | **1 428 CIDR** |
+| **CDN** | **1 991 CIDR** | **657 CIDR** |
+| **CLOUD** | **9 332 CIDR** | **2 373 CIDR** |
+| **VIDEO** | **7 639 CIDR** | **2 116 CIDR** |
+| **VPN** | **8 509 CIDR** | **1 432 CIDR** |
 | **MESSAGING** | **18 CIDR** | **8 CIDR** |
-| **ASN ALL** | **13 346 CIDR** | **4 977 CIDR** |
-| **ALL-CLOUD** | **9 366 CIDR** | **2 379 CIDR** |
+| **ASN ALL** | **13 353 CIDR** | **4 975 CIDR** |
+| **ALL-CLOUD** | **9 355 CIDR** | **2 373 CIDR** |
 
-**Обновлено:** 21 декабря 2026, 06:17 UTC · [полная статистика](data/statistics.json)
+**Обновлено:** 21 декабря 2026, 21:36 UTC · [полная статистика](data/statistics.json)
 
 > Статистика рассчитывается из опубликованных нормализованных CIDR-файлов после успешного прохождения проверок.
 <!-- AUTO-STATS:END -->
