@@ -1,6 +1,6 @@
 {
   "version": 44,
-  "updated": "2026-12-21 21:30:11 UTC",
+  "updated": "2026-12-22 07:12:29 UTC",
   "ripe_min_peers": 1,
   "sources": [
     "official provider feeds",
@@ -224,29 +224,29 @@
     "ipv6": 16
   },
   "aggregate": {
-    "ipv4": 18149,
-    "ipv6": 4114
+    "ipv4": 18150,
+    "ipv6": 4126
   },
   "audit": [
     {
       "provider": "aws",
-      "ipv4_prefixes": 5443,
-      "ipv6_prefixes": 1559,
-      "previous_ipv4_prefixes": 5456,
-      "previous_ipv6_prefixes": 1568,
-      "ipv4_change_percent": -0.24,
-      "ipv6_change_percent": -0.57,
+      "ipv4_prefixes": 5437,
+      "ipv6_prefixes": 1557,
+      "previous_ipv4_prefixes": 5443,
+      "previous_ipv6_prefixes": 1559,
+      "ipv4_change_percent": -0.11,
+      "ipv6_change_percent": -0.13,
       "status": "OK",
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
     },
     {
       "provider": "cloudflare",
-      "ipv4_prefixes": 889,
+      "ipv4_prefixes": 887,
       "ipv6_prefixes": 125,
-      "previous_ipv4_prefixes": 888,
+      "previous_ipv4_prefixes": 889,
       "previous_ipv6_prefixes": 125,
-      "ipv4_change_percent": 0.11,
+      "ipv4_change_percent": -0.22,
       "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "official+cloud-ip-ranges+sw.ext.io+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -254,11 +254,11 @@
     },
     {
       "provider": "hetzner",
-      "ipv4_prefixes": 4349,
+      "ipv4_prefixes": 4350,
       "ipv6_prefixes": 419,
       "previous_ipv4_prefixes": 4349,
       "previous_ipv6_prefixes": 419,
-      "ipv4_change_percent": 0.0,
+      "ipv4_change_percent": 0.02,
       "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -266,12 +266,12 @@
     },
     {
       "provider": "ovh",
-      "ipv4_prefixes": 2117,
-      "ipv6_prefixes": 441,
-      "previous_ipv4_prefixes": 2114,
-      "previous_ipv6_prefixes": 440,
-      "ipv4_change_percent": 0.14,
-      "ipv6_change_percent": 0.23,
+      "ipv4_prefixes": 2124,
+      "ipv6_prefixes": 448,
+      "previous_ipv4_prefixes": 2117,
+      "previous_ipv6_prefixes": 441,
+      "ipv4_change_percent": 0.33,
+      "ipv6_change_percent": 1.59,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
@@ -302,12 +302,12 @@
     },
     {
       "provider": "microsoft",
-      "ipv4_prefixes": 1042,
-      "ipv6_prefixes": 146,
+      "ipv4_prefixes": 1043,
+      "ipv6_prefixes": 147,
       "previous_ipv4_prefixes": 1042,
       "previous_ipv6_prefixes": 146,
-      "ipv4_change_percent": 0.0,
-      "ipv6_change_percent": 0.0,
+      "ipv4_change_percent": 0.1,
+      "ipv6_change_percent": 0.68,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
@@ -327,11 +327,11 @@
     {
       "provider": "alibaba",
       "ipv4_prefixes": 682,
-      "ipv6_prefixes": 198,
-      "previous_ipv4_prefixes": 681,
-      "previous_ipv6_prefixes": 195,
-      "ipv4_change_percent": 0.15,
-      "ipv6_change_percent": 1.54,
+      "ipv6_prefixes": 206,
+      "previous_ipv4_prefixes": 682,
+      "previous_ipv6_prefixes": 198,
+      "ipv4_change_percent": 0.0,
+      "ipv6_change_percent": 4.04,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
@@ -387,11 +387,11 @@
     {
       "provider": "vultr",
       "ipv4_prefixes": 1032,
-      "ipv6_prefixes": 295,
-      "previous_ipv4_prefixes": 1030,
-      "previous_ipv6_prefixes": 292,
-      "ipv4_change_percent": 0.19,
-      "ipv6_change_percent": 1.03,
+      "ipv6_prefixes": 293,
+      "previous_ipv4_prefixes": 1032,
+      "previous_ipv6_prefixes": 295,
+      "ipv4_change_percent": 0.0,
+      "ipv6_change_percent": -0.68,
       "status": "OK",
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "errors": 0
@@ -472,15 +472,15 @@
   "diff": {},
   "providers": {
     "aws": {
-      "ipv4": 5443,
-      "ipv6": 1559,
+      "ipv4": 5437,
+      "ipv6": 1557,
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
       "rejected_ipv6": 0
     },
     "cloudflare": {
-      "ipv4": 889,
+      "ipv4": 887,
       "ipv6": 125,
       "source": "official+cloud-ip-ranges+sw.ext.io+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
@@ -488,7 +488,7 @@
       "rejected_ipv6": 0
     },
     "hetzner": {
-      "ipv4": 4349,
+      "ipv4": 4350,
       "ipv6": 419,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
@@ -496,8 +496,8 @@
       "rejected_ipv6": 0
     },
     "ovh": {
-      "ipv4": 2117,
-      "ipv6": 441,
+      "ipv4": 2124,
+      "ipv6": 448,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
@@ -520,8 +520,8 @@
       "rejected_ipv6": 0
     },
     "microsoft": {
-      "ipv4": 1042,
-      "ipv6": 146,
+      "ipv4": 1043,
+      "ipv6": 147,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
@@ -540,7 +540,7 @@
     },
     "alibaba": {
       "ipv4": 682,
-      "ipv6": 198,
+      "ipv6": 206,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
@@ -580,7 +580,7 @@
     },
     "vultr": {
       "ipv4": 1032,
-      "ipv6": 295,
+      "ipv6": 293,
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "status": "OK",
       "rejected_ipv4": 0,
