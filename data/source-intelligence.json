@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-26T06:24:41Z",
+  "generated_at": "2026-12-26T18:07:41Z",
   "policy": {
     "mode": "observational",
     "mutates_subscriptions": false,
@@ -241,16 +241,16 @@
       "high_confidence_percent": 18.27
     },
     "aws": {
-      "records": 7035,
+      "records": 7036,
       "coverage": {
         "ipv4": 193116054,
-        "ipv6": 78087552715535555038382693285888
+        "ipv6": 78087562386942111955416090935296
       },
       "sources": {
         "IPVerse": 5683,
-        "RIPE RIS": 4540,
-        "RIPEstat": 4588,
-        "RouteViews": 4539,
+        "RIPE RIS": 4538,
+        "RIPEstat": 4587,
+        "RouteViews": 4544,
         "cloud-ip-ranges": 755,
         "official": 754
       },
@@ -310,7 +310,7 @@
         "IPVerse": 843,
         "RIPE RIS": 721,
         "RIPEstat": 741,
-        "RouteViews": 721,
+        "RouteViews": 722,
         "cloud-ip-ranges": 113,
         "official": 22,
         "sw.ext.io": 269
@@ -375,13 +375,13 @@
       },
       "sources": {
         "IPVerse": 300,
-        "RIPE RIS": 196,
+        "RIPE RIS": 197,
         "RIPEstat": 210,
         "RouteViews": 197,
         "cloud-ip-ranges": 132,
         "official": 148
       },
-      "mean_confidence": 43.7,
+      "mean_confidence": 43.71,
       "high_confidence_percent": 0.0
     },
     "hetzner": {
@@ -512,18 +512,18 @@
       "high_confidence_percent": 0.0
     },
     "vultr": {
-      "records": 1333,
+      "records": 1329,
       "coverage": {
-        "ipv4": 1652480,
-        "ipv6": 8727923370589368736204292358144
+        "ipv4": 1651456,
+        "ipv6": 8727933041995925653237690007552
       },
       "sources": {
         "IPVerse": 983,
-        "RIPE RIS": 739,
-        "RIPEstat": 1000,
-        "RouteViews": 741
+        "RIPE RIS": 740,
+        "RIPEstat": 993,
+        "RouteViews": 740
       },
-      "mean_confidence": 32.99,
+      "mean_confidence": 33.0,
       "high_confidence_percent": 0.0
     }
   },
@@ -584,7 +584,7 @@
     },
     {
       "provider": "aws",
-      "total_prefixes": 7035,
+      "total_prefixes": 7036,
       "independent_source_types": 6,
       "top_sources": [
         [
@@ -593,15 +593,15 @@
         ],
         [
           "RIPEstat",
-          4588
-        ],
-        [
-          "RIPE RIS",
-          4540
+          4587
         ],
         [
           "RouteViews",
-          4539
+          4544
+        ],
+        [
+          "RIPE RIS",
+          4538
         ],
         [
           "cloud-ip-ranges",
@@ -688,11 +688,11 @@
           741
         ],
         [
-          "RIPE RIS",
-          721
+          "RouteViews",
+          722
         ],
         [
-          "RouteViews",
+          "RIPE RIS",
           721
         ],
         [
@@ -808,12 +808,12 @@
           210
         ],
         [
-          "RouteViews",
+          "RIPE RIS",
           197
         ],
         [
-          "RIPE RIS",
-          196
+          "RouteViews",
+          197
         ],
         [
           "official",
@@ -1039,24 +1039,24 @@
     },
     {
       "provider": "vultr",
-      "total_prefixes": 1333,
+      "total_prefixes": 1329,
       "independent_source_types": 4,
       "top_sources": [
         [
           "RIPEstat",
-          1000
+          993
         ],
         [
           "IPVerse",
           983
         ],
         [
-          "RouteViews",
-          741
+          "RIPE RIS",
+          740
         ],
         [
-          "RIPE RIS",
-          739
+          "RouteViews",
+          740
         ]
       ]
     }
@@ -46796,8 +46796,9 @@
       "provider": "aws",
       "prefix": "130.137.16.0/24",
       "version": 4,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
+        "RIPE RIS",
         "RIPEstat",
         "RouteViews"
       ],
@@ -46807,12 +46808,10 @@
       "provider": "aws",
       "prefix": "130.137.26.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 2,
       "sources": [
         "IPVerse",
-        "RIPE RIS",
-        "RIPEstat",
-        "RouteViews"
+        "RIPEstat"
       ],
       "status": "confirmed"
     },
@@ -46843,11 +46842,12 @@
       "provider": "aws",
       "prefix": "130.137.63.0/24",
       "version": 4,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        "RIPEstat"
+        "RIPEstat",
+        "RouteViews"
       ],
-      "status": "single_source"
+      "status": "confirmed"
     },
     {
       "provider": "aws",
@@ -46920,12 +46920,11 @@
       "provider": "aws",
       "prefix": "130.137.89.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
         "RIPE RIS",
-        "RIPEstat",
-        "RouteViews"
+        "RIPEstat"
       ],
       "status": "confirmed"
     },
@@ -46933,8 +46932,9 @@
       "provider": "aws",
       "prefix": "130.137.90.0/24",
       "version": 4,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
+        "RIPE RIS",
         "RIPEstat",
         "RouteViews"
       ],
@@ -46954,11 +46954,12 @@
       "provider": "aws",
       "prefix": "130.137.102.0/24",
       "version": 4,
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         "IPVerse",
         "RIPE RIS",
-        "RIPEstat"
+        "RIPEstat",
+        "RouteViews"
       ],
       "status": "confirmed"
     },
@@ -46966,12 +46967,11 @@
       "provider": "aws",
       "prefix": "130.137.105.0/24",
       "version": 4,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "RIPEstat",
-        "RouteViews"
+        "RIPEstat"
       ],
-      "status": "confirmed"
+      "status": "single_source"
     },
     {
       "provider": "aws",
@@ -47013,10 +47013,9 @@
       "provider": "aws",
       "prefix": "130.137.118.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
-        "RIPE RIS",
         "RIPEstat",
         "RouteViews"
       ],
@@ -47052,10 +47051,9 @@
       "provider": "aws",
       "prefix": "130.137.130.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
-        "RIPE RIS",
         "RIPEstat",
         "RouteViews"
       ],
@@ -47065,10 +47063,9 @@
       "provider": "aws",
       "prefix": "130.137.133.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
-        "RIPE RIS",
         "RIPEstat",
         "RouteViews"
       ],
@@ -47165,8 +47162,8 @@
       "source_count": 3,
       "sources": [
         "IPVerse",
-        "RIPE RIS",
-        "RIPEstat"
+        "RIPEstat",
+        "RouteViews"
       ],
       "status": "confirmed"
     },
@@ -63725,12 +63722,11 @@
       "provider": "aws",
       "prefix": "173.82.63.0/24",
       "version": 4,
-      "source_count": 2,
+      "source_count": 1,
       "sources": [
-        "RIPEstat",
-        "RouteViews"
+        "RIPEstat"
       ],
-      "status": "confirmed"
+      "status": "single_source"
     },
     {
       "provider": "aws",
@@ -63757,11 +63753,12 @@
       "provider": "aws",
       "prefix": "173.82.108.0/24",
       "version": 4,
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         "IPVerse",
         "RIPE RIS",
-        "RIPEstat"
+        "RIPEstat",
+        "RouteViews"
       ],
       "status": "confirmed"
     },
@@ -63779,10 +63776,9 @@
       "provider": "aws",
       "prefix": "173.82.129.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
-        "RIPE RIS",
         "RIPEstat",
         "RouteViews"
       ],
@@ -63897,10 +63893,9 @@
       "provider": "aws",
       "prefix": "173.82.235.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
-        "RIPE RIS",
         "RIPEstat",
         "RouteViews"
       ],
@@ -89340,31 +89335,37 @@
       "provider": "aws",
       "prefix": "2602:f8d4:300::/40",
       "version": 6,
-      "source_count": 1,
+      "source_count": 3,
       "sources": [
+        "RIPE RIS",
+        "RIPEstat",
         "RouteViews"
       ],
-      "status": "single_source"
+      "status": "confirmed"
     },
     {
       "provider": "aws",
       "prefix": "2602:f8d4:400::/40",
       "version": 6,
-      "source_count": 1,
+      "source_count": 3,
       "sources": [
+        "RIPE RIS",
+        "RIPEstat",
         "RouteViews"
       ],
-      "status": "single_source"
+      "status": "confirmed"
     },
     {
       "provider": "aws",
       "prefix": "2602:f8d4:8300::/40",
       "version": 6,
-      "source_count": 1,
+      "source_count": 3,
       "sources": [
+        "RIPE RIS",
+        "RIPEstat",
         "RouteViews"
       ],
-      "status": "single_source"
+      "status": "confirmed"
     },
     {
       "provider": "aws",
@@ -91424,13 +91425,24 @@
     },
     {
       "provider": "aws",
-      "prefix": "2605:9cc0:3b4::/48",
+      "prefix": "2605:9cc0:3a7::/48",
       "version": 6,
       "source_count": 1,
       "sources": [
-        "RIPEstat"
+        "RouteViews"
       ],
       "status": "single_source"
+    },
+    {
+      "provider": "aws",
+      "prefix": "2605:9cc0:3b4::/48",
+      "version": 6,
+      "source_count": 2,
+      "sources": [
+        "RIPEstat",
+        "RouteViews"
+      ],
+      "status": "confirmed"
     },
     {
       "provider": "aws",
@@ -91446,11 +91458,12 @@
       "provider": "aws",
       "prefix": "2605:9cc0:3d4::/48",
       "version": 6,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        "RIPEstat"
+        "RIPEstat",
+        "RouteViews"
       ],
-      "status": "single_source"
+      "status": "confirmed"
     },
     {
       "provider": "aws",
@@ -91477,22 +91490,10 @@
     },
     {
       "provider": "aws",
-      "prefix": "2605:9cc0:c00::/48",
+      "prefix": "2605:9cc0:c00::/46",
       "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
-      "status": "single_source"
-    },
-    {
-      "provider": "aws",
-      "prefix": "2605:9cc0:c03::/48",
-      "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
+      "source_count": 0,
+      "sources": [],
       "status": "single_source"
     },
     {
@@ -91550,33 +91551,22 @@
     },
     {
       "provider": "aws",
-      "prefix": "2605:9cc0:c15::/48",
+      "prefix": "2605:9cc0:c14::/46",
       "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
-      "status": "single_source"
-    },
-    {
-      "provider": "aws",
-      "prefix": "2605:9cc0:c17::/48",
-      "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
+      "source_count": 0,
+      "sources": [],
       "status": "single_source"
     },
     {
       "provider": "aws",
       "prefix": "2605:9cc0:c19::/48",
       "version": 6,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
-        "RIPEstat"
+        "RIPEstat",
+        "RouteViews"
       ],
-      "status": "single_source"
+      "status": "confirmed"
     },
     {
       "provider": "aws",
@@ -91584,6 +91574,24 @@
       "version": 6,
       "source_count": 0,
       "sources": [],
+      "status": "single_source"
+    },
+    {
+      "provider": "aws",
+      "prefix": "2605:9cc0:c1c::/47",
+      "version": 6,
+      "source_count": 0,
+      "sources": [],
+      "status": "single_source"
+    },
+    {
+      "provider": "aws",
+      "prefix": "2605:9cc0:c1e::/48",
+      "version": 6,
+      "source_count": 1,
+      "sources": [
+        "RouteViews"
+      ],
       "status": "single_source"
     },
     {
@@ -117513,11 +117521,12 @@
       "provider": "cloudflare",
       "prefix": "2606:54c2:5::/48",
       "version": 6,
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         "IPVerse",
         "RIPE RIS",
-        "RIPEstat"
+        "RIPEstat",
+        "RouteViews"
       ],
       "status": "confirmed"
     },
@@ -129585,11 +129594,12 @@
       "provider": "gcore",
       "prefix": "151.246.170.0/24",
       "version": 4,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
+        "RIPE RIS",
         "RIPEstat"
       ],
-      "status": "single_source"
+      "status": "confirmed"
     },
     {
       "provider": "gcore",
@@ -242817,16 +242827,6 @@
     },
     {
       "provider": "vultr",
-      "prefix": "43.245.237.0/24",
-      "version": 4,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
-      "status": "single_source"
-    },
-    {
-      "provider": "vultr",
       "prefix": "44.1.2.0/23",
       "version": 4,
       "source_count": 1,
@@ -244618,16 +244618,6 @@
     },
     {
       "provider": "vultr",
-      "prefix": "46.203.97.0/24",
-      "version": 4,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
-      "status": "single_source"
-    },
-    {
-      "provider": "vultr",
       "prefix": "46.203.102.0/24",
       "version": 4,
       "source_count": 1,
@@ -245753,12 +245743,11 @@
       "provider": "vultr",
       "prefix": "82.27.79.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
         "RIPE RIS",
-        "RIPEstat",
-        "RouteViews"
+        "RIPEstat"
       ],
       "status": "confirmed"
     },
@@ -245779,12 +245768,11 @@
       "provider": "vultr",
       "prefix": "82.27.140.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
         "RIPE RIS",
-        "RIPEstat",
-        "RouteViews"
+        "RIPEstat"
       ],
       "status": "confirmed"
     },
@@ -245792,12 +245780,11 @@
       "provider": "vultr",
       "prefix": "82.27.142.0/24",
       "version": 4,
-      "source_count": 4,
+      "source_count": 3,
       "sources": [
         "IPVerse",
         "RIPE RIS",
-        "RIPEstat",
-        "RouteViews"
+        "RIPEstat"
       ],
       "status": "confirmed"
     },
@@ -245823,16 +245810,6 @@
         "RouteViews"
       ],
       "status": "confirmed"
-    },
-    {
-      "provider": "vultr",
-      "prefix": "82.38.215.0/24",
-      "version": 4,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
-      "status": "single_source"
     },
     {
       "provider": "vultr",
@@ -246811,16 +246788,6 @@
       "source_count": 1,
       "sources": [
         "IPVerse"
-      ],
-      "status": "single_source"
-    },
-    {
-      "provider": "vultr",
-      "prefix": "91.124.117.0/24",
-      "version": 4,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
       ],
       "status": "single_source"
     },
@@ -254577,11 +254544,12 @@
       "provider": "vultr",
       "prefix": "2001:19f0:ffff::/48",
       "version": 6,
-      "source_count": 3,
+      "source_count": 4,
       "sources": [
         "IPVerse",
         "RIPE RIS",
-        "RIPEstat"
+        "RIPEstat",
+        "RouteViews"
       ],
       "status": "confirmed"
     },
@@ -255856,10 +255824,12 @@
     },
     {
       "provider": "vultr",
-      "prefix": "2a10:ccc1:41c::/47",
+      "prefix": "2a10:ccc1:41c::/48",
       "version": 6,
-      "source_count": 0,
-      "sources": [],
+      "source_count": 1,
+      "sources": [
+        "RIPEstat"
+      ],
       "status": "single_source"
     },
     {
@@ -255917,6 +255887,17 @@
         "RIPEstat"
       ],
       "status": "single_source"
+    },
+    {
+      "provider": "vultr",
+      "prefix": "2a10:ccc1:42b::/48",
+      "version": 6,
+      "source_count": 2,
+      "sources": [
+        "RIPE RIS",
+        "RIPEstat"
+      ],
+      "status": "confirmed"
     },
     {
       "provider": "vultr",
@@ -256070,12 +256051,10 @@
     },
     {
       "provider": "vultr",
-      "prefix": "2a10:ccc1:457::/48",
+      "prefix": "2a10:ccc1:456::/47",
       "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
+      "source_count": 0,
+      "sources": [],
       "status": "single_source"
     },
     {
@@ -256224,12 +256203,10 @@
     },
     {
       "provider": "vultr",
-      "prefix": "2a10:ccc1:47d::/48",
+      "prefix": "2a10:ccc1:47c::/47",
       "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
+      "source_count": 0,
+      "sources": [],
       "status": "single_source"
     },
     {
@@ -256334,20 +256311,10 @@
     },
     {
       "provider": "vultr",
-      "prefix": "2a10:ccc1:49c::/47",
+      "prefix": "2a10:ccc1:49c::/46",
       "version": 6,
       "source_count": 0,
       "sources": [],
-      "status": "single_source"
-    },
-    {
-      "provider": "vultr",
-      "prefix": "2a10:ccc1:49f::/48",
-      "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
       "status": "single_source"
     },
     {
@@ -256430,28 +256397,10 @@
     },
     {
       "provider": "vultr",
-      "prefix": "2a10:ccc1:4b8::/46",
+      "prefix": "2a10:ccc1:4b8::/45",
       "version": 6,
       "source_count": 0,
       "sources": [],
-      "status": "single_source"
-    },
-    {
-      "provider": "vultr",
-      "prefix": "2a10:ccc1:4bc::/47",
-      "version": 6,
-      "source_count": 0,
-      "sources": [],
-      "status": "single_source"
-    },
-    {
-      "provider": "vultr",
-      "prefix": "2a10:ccc1:4be::/48",
-      "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
       "status": "single_source"
     },
     {
@@ -256500,12 +256449,10 @@
     },
     {
       "provider": "vultr",
-      "prefix": "2a10:ccc1:4cc::/48",
+      "prefix": "2a10:ccc1:4cc::/47",
       "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
+      "source_count": 0,
+      "sources": [],
       "status": "single_source"
     },
     {
@@ -256613,6 +256560,17 @@
         "RIPEstat"
       ],
       "status": "single_source"
+    },
+    {
+      "provider": "vultr",
+      "prefix": "2a10:ccc1:4ec::/48",
+      "version": 6,
+      "source_count": 2,
+      "sources": [
+        "RIPE RIS",
+        "RIPEstat"
+      ],
+      "status": "confirmed"
     },
     {
       "provider": "vultr",
@@ -256886,22 +256844,11 @@
     },
     {
       "provider": "vultr",
-      "prefix": "2a10:ccc1:7c9::/48",
-      "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RouteViews"
-      ],
-      "status": "single_source"
-    },
-    {
-      "provider": "vultr",
       "prefix": "2a10:ccc1:7cf::/48",
       "version": 6,
-      "source_count": 3,
+      "source_count": 2,
       "sources": [
         "IPVerse",
-        "RIPE RIS",
         "RIPEstat"
       ],
       "status": "confirmed"
@@ -256946,12 +256893,10 @@
     },
     {
       "provider": "vultr",
-      "prefix": "2a10:ccc1:7df::/48",
+      "prefix": "2a10:ccc1:7de::/47",
       "version": 6,
-      "source_count": 1,
-      "sources": [
-        "RIPEstat"
-      ],
+      "source_count": 0,
+      "sources": [],
       "status": "single_source"
     },
     {
@@ -257008,11 +256953,31 @@
     },
     {
       "provider": "vultr",
+      "prefix": "2a10:ccc1:7f7::/48",
+      "version": 6,
+      "source_count": 1,
+      "sources": [
+        "RouteViews"
+      ],
+      "status": "single_source"
+    },
+    {
+      "provider": "vultr",
       "prefix": "2a10:ccc1:7f9::/48",
       "version": 6,
       "source_count": 1,
       "sources": [
         "RIPEstat"
+      ],
+      "status": "single_source"
+    },
+    {
+      "provider": "vultr",
+      "prefix": "2a10:ccc1:7fc::/48",
+      "version": 6,
+      "source_count": 1,
+      "sources": [
+        "RouteViews"
       ],
       "status": "single_source"
     },
