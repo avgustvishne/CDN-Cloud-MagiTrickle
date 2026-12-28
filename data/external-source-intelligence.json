@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-28T07:24:15Z",
+  "generated_at": "2026-12-28T22:59:20Z",
   "policy": {
     "mode": "observational",
     "mutates_subscriptions": false,
@@ -18,7 +18,7 @@
       "bytes": 7371,
       "sha256": "7cb69bd51519ad0f6b0cfad211b2e5013f53b371516f966f90da4b6a7e612c1d",
       "entries": 486,
-      "checked_at": "2026-12-28T07:24:04Z"
+      "checked_at": "2026-12-28T22:59:07Z"
     },
     {
       "id": "antifilter-community-ip",
@@ -42,7 +42,7 @@
           "overlap_performance_ips": 0
         }
       },
-      "checked_at": "2026-12-28T07:24:04Z"
+      "checked_at": "2026-12-28T22:59:07Z"
     },
     {
       "id": "antifilter-domain",
@@ -52,7 +52,7 @@
       "bytes": 39607365,
       "sha256": "8eef9287f4459cccdcdd6c83b2abd4c70f278c51f581362c3fc92bece8efa7c5",
       "entries": 1978009,
-      "checked_at": "2026-12-28T07:24:04Z"
+      "checked_at": "2026-12-28T22:59:07Z"
     },
     {
       "id": "antifilter-ip",
@@ -76,31 +76,31 @@
           "overlap_performance_ips": 0
         }
       },
-      "checked_at": "2026-12-28T07:24:04Z"
+      "checked_at": "2026-12-28T22:59:07Z"
     },
     {
       "id": "cdn-ip-ranges-all",
       "type": "ip",
       "url": "https://raw.githubusercontent.com/123jjck/cdn-ip-ranges/main/all/all_plain.txt",
       "status": "OK",
-      "bytes": 307982,
-      "sha256": "8eed693b724d3ace12ff55096f5974ca650acde3622212a15fe963a01d059ece",
-      "entries": 18165,
+      "bytes": 307927,
+      "sha256": "9ced804f64f57ebffe4870bb973aa93ecd5a02cc3e863aef1c2f572dd4ccdd05",
+      "entries": 18162,
       "metrics": {
         "4": {
-          "prefixes": 11995,
-          "coverage_ips": 179335177,
+          "prefixes": 11994,
+          "coverage_ips": 179337225,
           "overlap_full_ips": 139050175,
           "overlap_performance_ips": 20456900
         },
         "6": {
-          "prefixes": 6170,
-          "coverage_ips": 123173621545150954177480263467021,
-          "overlap_full_ips": 41319802714672160396425367126029,
-          "overlap_performance_ips": 25206125104536605279555655041024
+          "prefixes": 6168,
+          "coverage_ips": 123173608246966938416559341699085,
+          "overlap_full_ips": 41319788207562325020875270651917,
+          "overlap_performance_ips": 25206123895610785664926480334848
         }
       },
-      "checked_at": "2026-12-28T07:24:04Z"
+      "checked_at": "2026-12-28T22:59:07Z"
     },
     {
       "id": "itdog-geoblock-domain",
@@ -110,7 +110,7 @@
       "bytes": 6622,
       "sha256": "e28d3a4640bccbc23d4fbfefd00cd6cb1422871e05f9ef2655819e1341dd8e36",
       "entries": 465,
-      "checked_at": "2026-12-28T07:24:04Z"
+      "checked_at": "2026-12-28T22:59:07Z"
     },
     {
       "id": "refilter-domain",
@@ -120,7 +120,7 @@
       "bytes": 1333439,
       "sha256": "89fd170bd89db1ec610a1889258b6e7e63596604f55ad366087ecae060a3df0a",
       "entries": 79263,
-      "checked_at": "2026-12-28T07:24:04Z"
+      "checked_at": "2026-12-28T22:59:07Z"
     },
     {
       "id": "refilter-ip",
@@ -144,7 +144,7 @@
           "overlap_performance_ips": 0
         }
       },
-      "checked_at": "2026-12-28T07:24:04Z"
+      "checked_at": "2026-12-28T22:59:07Z"
     },
     {
       "id": "russia-whitelist-geoip",
@@ -154,39 +154,9 @@
         "https://raw.githubusercontent.com/vahellame/russia-whitelist-geoip/main/data/vk",
         "https://raw.githubusercontent.com/vahellame/russia-whitelist-geoip/main/data/yandex"
       ],
-      "status": "OK",
-      "bytes": 143,
-      "sha256": "471a61c8bd80653d36c2592d0917f70e8ba11100b7fade890cbc103f0ce603a3",
-      "entries": 4,
-      "metrics": {
-        "4": {
-          "prefixes": 4,
-          "coverage_ips": 4,
-          "overlap_full_ips": 0,
-          "overlap_performance_ips": 0
-        },
-        "6": {
-          "prefixes": 0,
-          "coverage_ips": 0,
-          "overlap_full_ips": 0,
-          "overlap_performance_ips": 0
-        }
-      },
-      "checked_at": "2026-12-28T07:24:04Z",
-      "categories": {
-        "other": {
-          "prefixes": 1,
-          "coverage_ips": 1
-        },
-        "vk": {
-          "prefixes": 2,
-          "coverage_ips": 2
-        },
-        "yandex": {
-          "prefixes": 1,
-          "coverage_ips": 1
-        }
-      }
+      "status": "ERROR",
+      "error": "HTTP Error 503: Backend.max_conn reached",
+      "checked_at": "2026-12-28T22:59:07Z"
     }
   ],
   "domain_consensus": {
