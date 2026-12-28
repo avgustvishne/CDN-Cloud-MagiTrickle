@@ -1,15 +1,15 @@
 # Здоровье источников данных
 
-**8/8 источников отвечают.** Проверено: `2026-12-28 07:03:52 UTC`.
+**8/8 источников отвечают.** Проверено: `2026-12-28 22:56:52 UTC`.
 
 | Источник | Статус | Размер ответа |
 |---|:---:|---:|
 | AWS | ✅ | 2.7 MB |
 | Cloudflare | ✅ | 230 B |
 | IPVerse | ✅ | 16.9 KB |
-| RIPEstat | ✅ | 679.3 KB |
+| RIPEstat | ✅ | 678.9 KB |
 | RouteViews | ✅ | 4.3 KB |
-| RussiaFancyLists | ✅ | 622.8 KB |
+| RussiaFancyLists | ✅ | 622.2 KB |
 | cloud-egress-ip-ranges | ✅ | 126.3 MB |
 | cloud-ip-ranges | ✅ | 194.7 KB |
 
