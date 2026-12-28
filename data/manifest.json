@@ -1,6 +1,6 @@
 {
   "version": 44,
-  "updated": "2026-12-27 18:29:08 UTC",
+  "updated": "2026-12-28 07:03:52 UTC",
   "ripe_min_peers": 1,
   "sources": [
     "official provider feeds",
@@ -224,17 +224,17 @@
     "ipv6": 16
   },
   "aggregate": {
-    "ipv4": 18171,
-    "ipv6": 4158
+    "ipv4": 18172,
+    "ipv6": 4156
   },
   "audit": [
     {
       "provider": "aws",
       "ipv4_prefixes": 5466,
       "ipv6_prefixes": 1572,
-      "previous_ipv4_prefixes": 5464,
+      "previous_ipv4_prefixes": 5466,
       "previous_ipv6_prefixes": 1572,
-      "ipv4_change_percent": 0.04,
+      "ipv4_change_percent": 0.0,
       "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -254,23 +254,23 @@
     },
     {
       "provider": "hetzner",
-      "ipv4_prefixes": 4325,
-      "ipv6_prefixes": 419,
+      "ipv4_prefixes": 4324,
+      "ipv6_prefixes": 417,
       "previous_ipv4_prefixes": 4325,
       "previous_ipv6_prefixes": 419,
-      "ipv4_change_percent": 0.0,
-      "ipv6_change_percent": 0.0,
+      "ipv4_change_percent": -0.02,
+      "ipv6_change_percent": -0.48,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
     },
     {
       "provider": "ovh",
-      "ipv4_prefixes": 2129,
+      "ipv4_prefixes": 2131,
       "ipv6_prefixes": 457,
       "previous_ipv4_prefixes": 2129,
       "previous_ipv6_prefixes": 457,
-      "ipv4_change_percent": 0.0,
+      "ipv4_change_percent": 0.09,
       "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -278,11 +278,11 @@
     },
     {
       "provider": "akamai",
-      "ipv4_prefixes": 350,
+      "ipv4_prefixes": 353,
       "ipv6_prefixes": 248,
       "previous_ipv4_prefixes": 350,
       "previous_ipv6_prefixes": 248,
-      "ipv4_change_percent": 0.0,
+      "ipv4_change_percent": 0.86,
       "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -362,11 +362,11 @@
     },
     {
       "provider": "melbicom",
-      "ipv4_prefixes": 102,
+      "ipv4_prefixes": 101,
       "ipv6_prefixes": 19,
       "previous_ipv4_prefixes": 102,
       "previous_ipv6_prefixes": 19,
-      "ipv4_change_percent": 0.0,
+      "ipv4_change_percent": -0.98,
       "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -386,12 +386,12 @@
     },
     {
       "provider": "vultr",
-      "ipv4_prefixes": 1019,
+      "ipv4_prefixes": 1016,
       "ipv6_prefixes": 306,
-      "previous_ipv4_prefixes": 1021,
-      "previous_ipv6_prefixes": 305,
-      "ipv4_change_percent": -0.2,
-      "ipv6_change_percent": 0.33,
+      "previous_ipv4_prefixes": 1019,
+      "previous_ipv6_prefixes": 306,
+      "ipv4_change_percent": -0.29,
+      "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "errors": 0
@@ -488,15 +488,15 @@
       "rejected_ipv6": 0
     },
     "hetzner": {
-      "ipv4": 4325,
-      "ipv6": 419,
+      "ipv4": 4324,
+      "ipv6": 417,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
       "rejected_ipv6": 0
     },
     "ovh": {
-      "ipv4": 2129,
+      "ipv4": 2131,
       "ipv6": 457,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
@@ -504,7 +504,7 @@
       "rejected_ipv6": 0
     },
     "akamai": {
-      "ipv4": 350,
+      "ipv4": 353,
       "ipv6": 248,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
@@ -563,7 +563,7 @@
       "rejected_ipv6": 0
     },
     "melbicom": {
-      "ipv4": 102,
+      "ipv4": 101,
       "ipv6": 19,
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
@@ -579,7 +579,7 @@
       "rejected_ipv6": 0
     },
     "vultr": {
-      "ipv4": 1019,
+      "ipv4": 1016,
       "ipv6": 306,
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "status": "OK",
