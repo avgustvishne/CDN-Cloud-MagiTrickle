@@ -1,23 +1,22 @@
-## Subscription update — v44 · 2026-12-29 20:24:54 UTC
+## Subscription update — v44 · 2026-12-30 07:00:15 UTC
 
-Generated: 2026-12-29 20:24:54 UTC
+Generated: 2026-12-30 07:00:15 UTC
 
-- Aggregate IPv4: **18,184**
-- Aggregate IPv6: **4,177**
+- Aggregate IPv4: **18,166**
+- Aggregate IPv6: **4,183**
 
 ### Changes
 
 | Provider | IPv4 (+ / -) | IPv6 (+ / -) |
 |---|---:|---:|
-| alibaba | +3 / -0 | +0 / -0 |
-| aws | +1 / -0 | +5 / -3 |
-| cdn77 | +1 / -1 | +0 / -0 |
-| cloudflare | +0 / -1 | +0 / -0 |
-| gcore | +1 / -0 | +1 / -0 |
-| microsoft | +0 / -2 | +0 / -0 |
+| akamai | +1 / -0 | +2 / -0 |
+| alibaba | +1 / -1 | +0 / -0 |
+| aws | +6 / -26 | +28 / -21 |
+| cloudflare | +1 / -0 | +0 / -0 |
+| gcore | +1 / -1 | +0 / -0 |
 | oracle | +150 / -107 | +0 / -0 |
-| ovh | +4 / -0 | +0 / -0 |
-| vultr | +3 / -5 | +12 / -9 |
+| ovh | +2 / -3 | +2 / -1 |
+| vultr | +0 / -0 | +16 / -20 |
 
 ### Safety
 
