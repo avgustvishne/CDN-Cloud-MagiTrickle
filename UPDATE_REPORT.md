@@ -1,19 +1,19 @@
 # CDN-Cloud-MagiTrickle — Update Report
 
-Обновлено: 2026-12-30 20:07:47Z
+Обновлено: 2026-12-31 07:06:11Z
 
 ## Подписки
 
 | Подписка | CIDR | IPv4 | IPv6 |
 |---|---:|---:|---:|
-| balanced-v4 | 9 433 | 9 433 | 0 |
-| balanced-v6 | 1 868 | 0 | 1 868 |
+| balanced-v4 | 9 442 | 9 442 | 0 |
+| balanced-v6 | 1 876 | 0 | 1 876 |
 | cdn-v4 | 1 993 | 1 993 | 0 |
 | cdn-v6 | 652 | 0 | 652 |
-| cloud-v4 | 9 347 | 9 347 | 0 |
-| cloud-v6 | 2 417 | 0 | 2 417 |
-| full-v4 | 17 977 | 17 977 | 0 |
-| full-v6 | 4 200 | 0 | 4 200 |
+| cloud-v4 | 9 348 | 9 348 | 0 |
+| cloud-v6 | 2 425 | 0 | 2 425 |
+| full-v4 | 17 987 | 17 987 | 0 |
+| full-v6 | 4 216 | 0 | 4 216 |
 | messaging-v4 | 18 | 18 | 0 |
 | messaging-v6 | 8 | 0 | 8 |
 | minimal-v4 | 1 993 | 1 993 | 0 |
@@ -22,29 +22,29 @@
 | performance-v6 | 668 | 0 | 668 |
 | stable-v4 | 18 123 | 18 123 | 0 |
 | stable-v6 | 4 157 | 0 | 4 157 |
-| video-v4 | 7 654 | 7 654 | 0 |
-| video-v6 | 2 150 | 0 | 2 150 |
-| vpn-v4 | 8 345 | 8 345 | 0 |
-| vpn-v6 | 1 472 | 0 | 1 472 |
+| video-v4 | 7 655 | 7 655 | 0 |
+| video-v6 | 2 147 | 0 | 2 147 |
+| vpn-v4 | 8 354 | 8 354 | 0 |
+| vpn-v6 | 1 480 | 0 | 1 480 |
 
 ## Провайдеры
 
 | Провайдер | IPv4 | IPv6 | Статус |
 |---|---:|---:|---|
-| aws | 5457 | 1590 | OK |
+| aws | 5458 | 1587 | OK |
 | cloudflare | 885 | 125 | OK |
-| hetzner | 4326 | 418 | OK |
-| ovh | 2141 | 468 | OK |
+| hetzner | 4325 | 419 | OK |
+| ovh | 2147 | 471 | OK |
 | akamai | 354 | 250 | OK |
 | digitalocean | 248 | 15 | OK |
 | microsoft | 1044 | 147 | OK |
-| oracle | 1277 | 331 | KEEP_OLD_PARTIAL |
-| alibaba | 686 | 210 | OK |
+| oracle | 1278 | 331 | KEEP_OLD_PARTIAL |
+| alibaba | 686 | 221 | OK |
 | cdn77 | 202 | 33 | OK |
 | fastly | 52 | 39 | OK |
 | melbicom | 101 | 19 | OK |
 | buyvm | 23 | 29 | OK |
-| vultr | 862 | 317 | OK |
+| vultr | 864 | 321 | OK |
 | contabo | 272 | 2 | OK |
 | scaleway | 11 | 1 | OK |
 | gcore | 502 | 206 | FILTERED |
@@ -57,5 +57,5 @@
 - Engine: final-v44-source-fusion-ipverse
 - Global-only: True
 - Лимит на провайдера: None (искусственного лимита нет)
-- Общий IPv4: 18028 CIDR
-- Общий IPv6: 4200 CIDR
+- Общий IPv4: 18039 CIDR
+- Общий IPv6: 4216 CIDR
