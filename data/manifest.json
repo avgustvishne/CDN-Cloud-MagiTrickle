@@ -1,6 +1,6 @@
 {
   "version": 44,
-  "updated": "2027-01-01 07:21:16 UTC",
+  "updated": "2027-01-01 20:21:20 UTC",
   "ripe_min_peers": 1,
   "sources": [
     "official provider feeds",
@@ -224,18 +224,18 @@
     "ipv6": 16
   },
   "aggregate": {
-    "ipv4": 18050,
-    "ipv6": 4225
+    "ipv4": 18054,
+    "ipv6": 4210
   },
   "audit": [
     {
       "provider": "aws",
       "ipv4_prefixes": 5459,
-      "ipv6_prefixes": 1593,
-      "previous_ipv4_prefixes": 5446,
-      "previous_ipv6_prefixes": 1581,
-      "ipv4_change_percent": 0.24,
-      "ipv6_change_percent": 0.76,
+      "ipv6_prefixes": 1587,
+      "previous_ipv4_prefixes": 5459,
+      "previous_ipv6_prefixes": 1593,
+      "ipv4_change_percent": 0.0,
+      "ipv6_change_percent": -0.38,
       "status": "OK",
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
@@ -268,9 +268,9 @@
       "provider": "ovh",
       "ipv4_prefixes": 2149,
       "ipv6_prefixes": 471,
-      "previous_ipv4_prefixes": 2148,
+      "previous_ipv4_prefixes": 2149,
       "previous_ipv6_prefixes": 471,
-      "ipv4_change_percent": 0.05,
+      "ipv4_change_percent": 0.0,
       "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
@@ -279,11 +279,11 @@
     {
       "provider": "akamai",
       "ipv4_prefixes": 355,
-      "ipv6_prefixes": 250,
+      "ipv6_prefixes": 247,
       "previous_ipv4_prefixes": 355,
       "previous_ipv6_prefixes": 250,
       "ipv4_change_percent": 0.0,
-      "ipv6_change_percent": 0.0,
+      "ipv6_change_percent": -1.2,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
@@ -302,12 +302,12 @@
     },
     {
       "provider": "microsoft",
-      "ipv4_prefixes": 1045,
+      "ipv4_prefixes": 1046,
       "ipv6_prefixes": 148,
-      "previous_ipv4_prefixes": 1044,
-      "previous_ipv6_prefixes": 147,
+      "previous_ipv4_prefixes": 1045,
+      "previous_ipv6_prefixes": 148,
       "ipv4_change_percent": 0.1,
-      "ipv6_change_percent": 0.68,
+      "ipv6_change_percent": 0.0,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
@@ -327,11 +327,11 @@
     {
       "provider": "alibaba",
       "ipv4_prefixes": 686,
-      "ipv6_prefixes": 221,
+      "ipv6_prefixes": 223,
       "previous_ipv4_prefixes": 686,
       "previous_ipv6_prefixes": 221,
       "ipv4_change_percent": 0.0,
-      "ipv6_change_percent": 0.0,
+      "ipv6_change_percent": 0.9,
       "status": "OK",
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
@@ -351,11 +351,11 @@
     {
       "provider": "fastly",
       "ipv4_prefixes": 52,
-      "ipv6_prefixes": 39,
+      "ipv6_prefixes": 38,
       "previous_ipv4_prefixes": 52,
       "previous_ipv6_prefixes": 39,
       "ipv4_change_percent": 0.0,
-      "ipv6_change_percent": 0.0,
+      "ipv6_change_percent": -2.56,
       "status": "OK",
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "errors": 0
@@ -375,23 +375,23 @@
     {
       "provider": "buyvm",
       "ipv4_prefixes": 23,
-      "ipv6_prefixes": 29,
+      "ipv6_prefixes": 28,
       "previous_ipv4_prefixes": 23,
       "previous_ipv6_prefixes": 29,
       "ipv4_change_percent": 0.0,
-      "ipv6_change_percent": 0.0,
+      "ipv6_change_percent": -3.45,
       "status": "OK",
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "errors": 0
     },
     {
       "provider": "vultr",
-      "ipv4_prefixes": 867,
-      "ipv6_prefixes": 323,
+      "ipv4_prefixes": 870,
+      "ipv6_prefixes": 317,
       "previous_ipv4_prefixes": 867,
-      "previous_ipv6_prefixes": 322,
-      "ipv4_change_percent": 0.0,
-      "ipv6_change_percent": 0.31,
+      "previous_ipv6_prefixes": 323,
+      "ipv4_change_percent": 0.35,
+      "ipv6_change_percent": -1.86,
       "status": "OK",
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "errors": 0
@@ -405,7 +405,7 @@
       "ipv4_change_percent": 0.0,
       "ipv6_change_percent": 0.0,
       "status": "OK",
-      "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
+      "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "errors": 0
     },
     {
@@ -473,7 +473,7 @@
   "providers": {
     "aws": {
       "ipv4": 5459,
-      "ipv6": 1593,
+      "ipv6": 1587,
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
@@ -505,7 +505,7 @@
     },
     "akamai": {
       "ipv4": 355,
-      "ipv6": 250,
+      "ipv6": 247,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
@@ -520,7 +520,7 @@
       "rejected_ipv6": 0
     },
     "microsoft": {
-      "ipv4": 1045,
+      "ipv4": 1046,
       "ipv6": 148,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
@@ -540,7 +540,7 @@
     },
     "alibaba": {
       "ipv4": 686,
-      "ipv6": 221,
+      "ipv6": 223,
       "source": "cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
@@ -556,7 +556,7 @@
     },
     "fastly": {
       "ipv4": 52,
-      "ipv6": 39,
+      "ipv6": 38,
       "source": "official+cloud-ip-ranges+RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "status": "OK",
       "rejected_ipv4": 0,
@@ -572,15 +572,15 @@
     },
     "buyvm": {
       "ipv4": 23,
-      "ipv6": 29,
+      "ipv6": 28,
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
       "status": "OK",
       "rejected_ipv4": 0,
       "rejected_ipv6": 0
     },
     "vultr": {
-      "ipv4": 867,
-      "ipv6": 323,
+      "ipv4": 870,
+      "ipv6": 317,
       "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "status": "OK",
       "rejected_ipv4": 0,
@@ -589,7 +589,7 @@
     "contabo": {
       "ipv4": 272,
       "ipv6": 2,
-      "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse+RIPE routing-status",
+      "source": "RIPEstat+RIPE RIS+RouteViews+IPVerse",
       "status": "OK",
       "rejected_ipv4": 0,
       "rejected_ipv6": 0
