@@ -1,19 +1,19 @@
 # CDN-Cloud-MagiTrickle — Update Report
 
-Обновлено: 2027-01-01 20:29:32Z
+Обновлено: 2027-01-02 07:00:40Z
 
 ## Подписки
 
 | Подписка | CIDR | IPv4 | IPv6 |
 |---|---:|---:|---:|
-| balanced-v4 | 9 454 | 9 454 | 0 |
+| balanced-v4 | 9 457 | 9 457 | 0 |
 | balanced-v6 | 1 868 | 0 | 1 868 |
 | cdn-v4 | 1 998 | 1 998 | 0 |
 | cdn-v6 | 648 | 0 | 648 |
 | cloud-v4 | 9 352 | 9 352 | 0 |
-| cloud-v6 | 2 428 | 0 | 2 428 |
-| full-v4 | 18 002 | 18 002 | 0 |
-| full-v6 | 4 210 | 0 | 4 210 |
+| cloud-v6 | 2 429 | 0 | 2 429 |
+| full-v4 | 18 005 | 18 005 | 0 |
+| full-v6 | 4 211 | 0 | 4 211 |
 | messaging-v4 | 18 | 18 | 0 |
 | messaging-v6 | 8 | 0 | 8 |
 | minimal-v4 | 1 998 | 1 998 | 0 |
@@ -23,18 +23,18 @@
 | stable-v4 | 18 123 | 18 123 | 0 |
 | stable-v6 | 4 157 | 0 | 4 157 |
 | video-v4 | 7 660 | 7 660 | 0 |
-| video-v6 | 2 144 | 0 | 2 144 |
-| vpn-v4 | 8 363 | 8 363 | 0 |
+| video-v6 | 2 145 | 0 | 2 145 |
+| vpn-v4 | 8 366 | 8 366 | 0 |
 | vpn-v6 | 1 475 | 0 | 1 475 |
 
 ## Провайдеры
 
 | Провайдер | IPv4 | IPv6 | Статус |
 |---|---:|---:|---|
-| aws | 5459 | 1587 | OK |
+| aws | 5459 | 1588 | OK |
 | cloudflare | 887 | 125 | OK |
 | hetzner | 4325 | 419 | OK |
-| ovh | 2149 | 471 | OK |
+| ovh | 2151 | 470 | OK |
 | akamai | 355 | 247 | OK |
 | digitalocean | 248 | 15 | OK |
 | microsoft | 1046 | 148 | OK |
@@ -44,7 +44,7 @@
 | fastly | 52 | 38 | OK |
 | melbicom | 101 | 19 | OK |
 | buyvm | 23 | 28 | OK |
-| vultr | 870 | 317 | OK |
+| vultr | 871 | 318 | OK |
 | contabo | 272 | 2 | OK |
 | scaleway | 11 | 1 | OK |
 | gcore | 503 | 206 | FILTERED |
@@ -57,5 +57,5 @@
 - Engine: final-v44-source-fusion-ipverse
 - Global-only: True
 - Лимит на провайдера: None (искусственного лимита нет)
-- Общий IPv4: 18054 CIDR
-- Общий IPv6: 4210 CIDR
+- Общий IPv4: 18057 CIDR
+- Общий IPv6: 4211 CIDR
